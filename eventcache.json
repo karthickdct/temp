@@ -1,0 +1,362 @@
+{
+    "0": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1767808828",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "1": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992117",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "2": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1767833141",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "3": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992117",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "4": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1767895246",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "5": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992115",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "6": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1767973865",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "7": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992115",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "8": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1767981151",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "9": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992115",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "10": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1768240844",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System shutdown",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    },
+    "11": {
+        "client_status": {
+            "type": "Event",
+            "timestamp": "1765992110",
+            "tenant_id": "",
+            "client_version": "117.1.4.2157",
+            "service_name": "Internet Security",
+            "status": "Disabled",
+            "has_error": "0",
+            "status_v2": "Disabled",
+            "device_classification_status": "unknown",
+            "host_info": {
+                "last_hostinfo_update_timestamp": "1739431123",
+                "hostname": "RPRADEEPA-LP",
+                "os": "Windows",
+                "os_version": "11.0.26100",
+                "device_make": "LENOVO",
+                "device_model": "20X1S10J00",
+                "serialNumber": "PF3M45Z3",
+                "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+                "managementID": "74142445E682FA40BE8DC81B8643D277",
+                "macAddresses": [
+                    "CC:15:31:80:68:12"
+                ]
+            },
+            "event": "System power-up",
+            "actor": "System",
+            "npa_status": "Disabled"
+        }
+    }
+}

@@ -1,0 +1,1048 @@
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : RPRADEEPA-LP
+   Primary Dns Suffix  . . . . . . . : pkrmsezdc.com
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+   DNS Suffix Search List. . . . . . : pkrmsezdc.com
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #3
+   Physical Address. . . . . . . . . : CC-15-31-80-68-13
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #4
+   Physical Address. . . . . . . . . : CE-15-31-80-68-12
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Intel(R) Wi-Fi 6 AX200 160MHz
+   Physical Address. . . . . . . . . : CC-15-31-80-68-12
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2401:4900:1f2c:62e6:212b:a269:5cc5:1fa2(Preferred) 
+   Temporary IPv6 Address. . . . . . : 2401:4900:1f2c:62e6:4d17:371:238f:a85f(Preferred) 
+   Link-local IPv6 Address . . . . . : fe80::7f7d:3b1d:dc08:9c91%7(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 192.168.1.3(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : 13 January 2026 16:42:01
+   Lease Expires . . . . . . . . . . : 14 January 2026 16:42:00
+   Default Gateway . . . . . . . . . : fe80::1%7
+                                       192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DHCPv6 IAID . . . . . . . . . . . : 114038065
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2C-84-54-95-CC-15-31-80-68-12
+   DNS Servers . . . . . . . . . . . : fe80::1%7
+                                       192.168.1.1
+                                       fe80::1%7
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+===========================================================================
+Interface List
+ 10...cc 15 31 80 68 13 ......Microsoft Wi-Fi Direct Virtual Adapter #3
+ 18...ce 15 31 80 68 12 ......Microsoft Wi-Fi Direct Virtual Adapter #4
+  7...cc 15 31 80 68 12 ......Intel(R) Wi-Fi 6 AX200 160MHz
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+          0.0.0.0          0.0.0.0      192.168.1.1      192.168.1.3     35
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+      192.168.1.0    255.255.255.0         On-link       192.168.1.3    291
+      192.168.1.3  255.255.255.255         On-link       192.168.1.3    291
+    192.168.1.255  255.255.255.255         On-link       192.168.1.3    291
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link       192.168.1.3    291
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link       192.168.1.3    291
+===========================================================================
+Persistent Routes:
+  None
+
+IPv6 Route Table
+===========================================================================
+Active Routes:
+ If Metric Network Destination      Gateway
+  7   4131 ::/0                     fe80::1
+  1    331 ::1/128                  On-link
+  7   4131 2401:4900:1f2c:62e6::/64 On-link
+  7     51 2401:4900:1f2c:62e6::/64 fe80::1
+  7    291 2401:4900:1f2c:62e6:212b:a269:5cc5:1fa2/128
+                                    On-link
+  7    291 2401:4900:1f2c:62e6:4d17:371:238f:a85f/128
+                                    On-link
+  7    291 fe80::/64                On-link
+  7    291 fe80::7f7d:3b1d:dc08:9c91/128
+                                    On-link
+  1    331 ff00::/8                 On-link
+  7    291 ff00::/8                 On-link
+===========================================================================
+Persistent Routes:
+  None
+
+Module Name  Display Name           Driver Type   Link Date             
+============ ====================== ============= ======================
+1394ohci     1394 OHCI Compliant Ho Kernel                              
+3ware        3ware                  Kernel        19-05-2015 03:58:03   
+ACPI         Microsoft ACPI Driver  Kernel        09-03-2028 13:01:32   
+AcpiAudioCom ACPI Audio Compositor  Kernel        19-07-2025 23:38:12   
+AcpiDev      ACPI Devices driver    Kernel        31-12-2033 19:37:39   
+acpiex       Microsoft ACPIEx Drive Kernel        06-05-1972 16:31:31   
+acpipagr     ACPI Processor Aggrega Kernel        08-12-1987 23:52:27   
+AcpiPmi      ACPI Power Meter Drive Kernel        16-11-1997 12:24:50   
+acpitime     ACPI Wake Alarm Driver Kernel                              
+acsock       acsock                 Kernel        04-09-2013 21:20:05   
+Acx01000     Acx01000               Kernel        06-01-2037 12:24:43   
+ADP80XX      ADP80XX                Kernel        10-04-2015 02:19:48   
+AFD          Ancillary Function Dri Kernel        09-04-2033 18:44:54   
+afunix       afunix                 Kernel                              
+ahcache      Application Compatibil Kernel        19-07-2018 02:59:50   
+amdgpio2     AMD GPIO Client Driver Kernel        07-02-2019 15:02:20   
+amdi2c       AMD I2C Controller Ser Kernel        20-03-2019 10:27:33   
+AmdK8        AMD K8 Processor Drive Kernel        20-02-2028 04:54:32   
+AmdPPM       AMD Processor Driver   Kernel                              
+amdsata      amdsata                Kernel        14-05-2015 17:44:52   
+amdsbs       amdsbs                 Kernel        12-12-2012 02:51:44   
+amdwps       AMD Workload Profiling Kernel        02-11-2002 22:04:27   
+amdxata      amdxata                Kernel        01-05-2015 06:25:35   
+AppID        AppID Driver           Kernel                              
+AppleKmdfFil Apple KMDF Filter Driv Kernel        03-10-2020 05:21:13   
+AppleLowerFi Apple Lower Filter Dri Kernel        03-10-2020 05:21:12   
+AppleSSD     Apple Solid State Driv Kernel        12-11-2019 02:54:17   
+applockerflt Smartlocker Filter Dri Kernel        19-09-1971 08:12:08   
+AppvStrm     AppvStrm               File System   16-07-1977 08:28:45   
+AppvVemgr    AppvVemgr              File System   21-09-1999 06:06:13   
+AppvVfs      AppvVfs                File System   11-11-2030 19:49:50   
+arcsas       Adaptec SAS/SATA-II RA Kernel        10-04-2015 00:42:07   
+AsyncMac     RAS Asynchronous Media Kernel        07-04-1985 20:32:29   
+atapi        IDE Channel            Kernel        18-02-1999 09:12:01   
+b06bdrv      QLogic Network Adapter Kernel        25-05-2016 12:33:08   
+bam          Background Activity Mo Kernel                              
+BasicDisplay BasicDisplay           Kernel                              
+BasicRender  BasicRender            Kernel        02-09-2023 11:57:03   
+bcmfn2       bcmfn2 Service         Kernel        01-11-2016 07:39:15   
+Beep         Beep                   Kernel        08-06-2017 13:35:06   
+bfs          Brokering File System  File System                         
+bhtsddr      bhtsddr                Kernel        02-11-2021 12:11:17   
+bindflt      Windows Bind Filter Dr File System   26-01-2010 01:21:53   
+bowser       Browser                File System                         
+BthA2dp      Microsoft Bluetooth A2 Kernel                              
+BthEnum      Bluetooth Enumerator S Kernel        15-05-1982 19:08:04   
+BthHFEnum    Microsoft Bluetooth Ha Kernel        20-06-1997 16:20:26   
+BthLEEnum    Bluetooth Low Energy D Kernel        13-12-1974 15:15:00   
+BthMini      Bluetooth Radio Driver Kernel        06-02-2018 15:16:25   
+BTHMODEM     Bluetooth Modem Commun Kernel        12-01-2009 10:38:11   
+BTHPORT      Bluetooth Port Driver  Kernel                              
+BTHUSB       Bluetooth Radio USB Dr Kernel                              
+bttflt       Microsoft Hyper-V VHDP Kernel        17-09-2027 22:00:34   
+buttonconver Service for Portable D Kernel                              
+CAD          Charge Arbitration Dri Kernel                              
+CDD          Canonical Display Driv Kernel        08-08-2013 10:01:52   
+cdfs         CD/DVD File System Rea File System   22-08-1986 03:04:12   
+cdrom        CD-ROM Driver          Kernel                              
+cht4iscsi    cht4iscsi              Kernel        05-02-2019 19:21:31   
+cht4vbd      Chelsio Virtual Bus Dr Kernel        05-02-2019 19:17:51   
+CimFS        CimFS                  File System   13-02-2012 01:00:59   
+circlass     Consumer IR Devices    Kernel                              
+CldFlt       Windows Cloud Files Fi File System   13-01-2036 05:32:40   
+CLFS         Common Log (CLFS)      Kernel        27-08-2010 01:30:45   
+CmBatt       Microsoft ACPI Control Kernel                              
+CNG          CNG                    Kernel        27-06-2007 23:28:50   
+cnghwassist  CNG Hardware Assist al Kernel                              
+CompositeBus Composite Bus Enumerat Kernel                              
+condrv       Console Driver         Kernel        22-12-1981 11:33:32   
+CSC          Offline Files Driver   Kernel        28-08-1995 01:54:22   
+CSDeviceCont CrowdStrike Device Con Kernel        12-08-2025 21:47:25   
+CSFirmwareAn CrowdStrike Firmware A Kernel        19-03-2024 00:02:14   
+cyverak      cyverak                Kernel        28-07-2025 17:14:45   
+cyvrfsfd     cyvrfsfd               File System   28-07-2025 17:15:28   
+cyvrmtgn     cyvrmtgn               Kernel        28-07-2025 17:15:18   
+dam          Desktop Activity Moder Kernel                              
+devmap       Usermode Device Mapper Kernel        26-10-2004 08:10:55   
+Dfsc         DFS Namespace Client D File System   20-08-2023 17:04:01   
+dg_ssudbus   SAMSUNG Mobile USB Com Kernel        26-09-2022 11:57:47   
+disk         Disk Driver            Kernel                              
+DisplayMux   Microsoft DisplayMux   Kernel        12-01-1986 04:34:35   
+dmvsc        dmvsc                  Kernel        03-11-2014 06:26:09   
+dptf_acpi    dptf_acpi              Kernel        24-07-2021 04:45:14   
+dptf_cpu     dptf_cpu               Kernel        24-07-2021 04:45:18   
+drmkaud      Microsoft Trusted Audi Kernel        07-11-1973 10:28:46   
+DXGKrnl      LDDM Graphics Subsyste Kernel        19-03-2012 19:32:23   
+ebdrv        QLogic 10 Gigabit Ethe Kernel        15-11-2020 15:42:10   
+ebdrv0       QLogic Legacy Ethernet Kernel        07-11-2020 15:37:41   
+EhStorClass  Enhanced Storage Filte Kernel                              
+EhStorTcgDrv Microsoft driver for s Kernel                              
+ErrDev       Microsoft Hardware Err Kernel                              
+esif_lf      esif_lf                Kernel        24-07-2021 04:45:42   
+ExecutionCon CPU Scheduler for High Kernel        16-02-2019 09:04:31   
+exfat        exFAT File System Driv File System   15-10-2030 16:16:51   
+fastfat      FAT12/16/32 File Syste File System                         
+fdc          Floppy Disk Controller Kernel        05-08-2005 08:33:52   
+FileCrypt    FileCrypt              File System                         
+FileInfo     File Information FS Mi File System                         
+Filetrace    Filetrace              File System                         
+flpydisk     Floppy Disk Driver     Kernel        16-06-2032 14:57:30   
+FltMgr       FltMgr                 File System                         
+FsDepends    File System Dependency File System   16-11-2012 16:39:29   
+fvevol       BitLocker Drive Encryp Kernel        13-11-2007 07:32:45   
+gencounter   Microsoft Hyper-V Gene Kernel        29-05-1979 14:48:22   
+genericusbfn Generic USB Function C Kernel                              
+GenPass      Microsoft GenPass Driv Kernel        01-12-2010 17:12:17   
+GPIOClx0101  Microsoft GPIO Class E Kernel        18-12-1990 04:06:23   
+HdAudAddServ Microsoft 1.1 UAA Func Kernel                              
+HDAudBus     Microsoft UAA Bus Driv Kernel                              
+HidBatt      HID UPS Battery Driver Kernel                              
+HidBth       Microsoft Bluetooth HI Kernel        02-05-2013 07:06:14   
+HidEventFilt Intel(R) HID Event Fil Kernel        02-02-2024 11:45:38   
+hidi2c       Microsoft I2C HID Mini Kernel                              
+hidinterrupt Common Driver for HID  Kernel                              
+HidIr        Microsoft Infrared HID Kernel        16-02-1987 01:09:01   
+hidspi       Microsoft SPI HID Mini Kernel                              
+HidSpiCx     HidSpi KMDF Class Exte Kernel        06-03-2023 05:31:46   
+HidUsb       Microsoft HID Class Dr Kernel                              
+HpSAMD       HpSAMD                 Kernel        27-03-2013 03:06:54   
+Hsp          Microsoft Pluton Servi Kernel                              
+HTTP         HTTP Service           Kernel        28-05-1984 06:24:33   
+hvcrash      hvcrash                Kernel                              
+hvservice    Microsoft Hypervisor S Kernel        13-12-2035 02:08:59   
+HwNClx0101   Microsoft Hardware Not Kernel        21-11-1987 20:50:20   
+hwpolicy     Hardware Policy Driver Kernel                              
+hyperkbd     hyperkbd               Kernel        03-02-1973 09:04:41   
+HyperVideo   HyperVideo             Kernel                              
+I3CHost      I3C Host Controller Se Kernel        04-05-2011 02:44:11   
+i8042prt     i8042 Keyboard and PS/ Kernel                              
+iagpio       Intel Serial IO GPIO C Kernel        23-07-2018 14:34:46   
+iai2c        Intel(R) Serial IO I2C Kernel        23-07-2018 14:34:39   
+iaLPSS2i_GPI Intel(R) Serial IO GPI Kernel        19-04-2018 13:23:24   
+iaLPSS2i_GPI Intel(R) Serial IO GPI Kernel        17-04-2018 14:55:15   
+iaLPSS2i_GPI Intel(R) Serial IO GPI Kernel        17-04-2018 12:37:03   
+iaLPSS2i_GPI Intel(R) Serial IO GPI Kernel        16-05-2018 11:16:36   
+iaLPSS2i_I2C Intel(R) Serial IO I2C Kernel        19-04-2018 13:22:58   
+iaLPSS2i_I2C Intel(R) Serial IO I2C Kernel        17-04-2018 14:54:40   
+iaLPSS2i_I2C Intel(R) Serial IO I2C Kernel        15-07-2019 10:42:12   
+iaLPSS2i_I2C Intel(R) Serial IO I2C Kernel        16-05-2018 11:16:02   
+iaLPSS2_GPIO Intel(R) Serial IO GPI Kernel        13-07-2021 13:32:32   
+iaLPSS2_I2C_ Intel(R) Serial IO I2C Kernel        13-07-2021 13:32:01   
+iaLPSSi_GPIO Intel(R) Serial IO GPI Kernel        02-02-2015 14:30:09   
+iaLPSSi_I2C  Intel(R) Serial IO I2C Kernel        24-02-2015 21:22:07   
+iaStorAVC    Intel Chipset SATA RAI Kernel        05-09-2019 17:37:32   
+iaStorV      Intel RAID Controller  Kernel        12-04-2011 00:18:16   
+ibbus        Mellanox InfiniBand Bu Kernel        19-06-2019 18:50:09   
+IBMPMDRV     IBMPMDRV               Kernel        13-08-2025 13:03:11   
+ibtusb       Intel(R) Wireless Blue Kernel        10-02-2025 17:42:34   
+igfxn        igfxn                  Kernel        19-08-2025 11:12:26   
+IndirectKmd  Indirect Displays Kern Kernel                              
+IntcAudioBus Intelr Smart Sound Tec Kernel        06-08-2024 18:33:40   
+IntcAzAudAdd Service for Realtek HD Kernel        23-04-2024 15:28:09   
+IntcDMic     Intelr Smart Sound Tec Kernel        06-08-2024 18:34:08   
+IntcOED      Intelr Smart Sound Tec Kernel        06-08-2024 18:35:43   
+IntcUSB      Intelr Smart Sound Tec Kernel        06-08-2024 18:34:23   
+intelide     intelide               Kernel        24-12-2006 22:39:23   
+intelpep     Intel(R) Power Engine  Kernel        22-06-2021 07:11:56   
+intelpmax    Intel(R) Dynamic Devic Kernel                              
+IntelPMT     Intel(R) Platform Moni Kernel                              
+intelppm     Intel Processor Driver Kernel                              
+iorate       Disk I/O Rate Filter D Kernel                              
+IpFilterDriv IP Traffic Filter Driv Kernel                              
+IPMIDRV      IPMIDRV                Kernel        19-06-2007 00:55:54   
+IPNAT        IP Network Address Tra Kernel                              
+IPT          IPT                    Kernel        23-07-1996 06:48:18   
+isapnp       isapnp                 Kernel                              
+iScsiPrt     iScsiPort Driver       Kernel                              
+ItSas35i     ItSas35i               Kernel        01-03-2021 15:45:20   
+kbdclass     Keyboard Class Driver  Kernel        03-11-2028 05:30:52   
+kbdhid       Keyboard HID Driver    Kernel        24-01-2015 11:28:37   
+kbldfltr     kbldfltr               Kernel                              
+kdnic        Microsoft Kernel Debug Kernel        08-03-1972 19:04:52   
+kdnic_legacy Microsoft Kernel Debug Kernel                              
+KSecDD       KSecDD                 Kernel                              
+KSecPkg      KSecPkg                Kernel                              
+ksthunk      Kernel Streaming Thunk Kernel                              
+lltdio       Link-Layer Topology Di Kernel                              
+LSI_SAS      LSI_SAS                Kernel        26-03-2015 01:06:48   
+LSI_SAS2i    LSI_SAS2i              Kernel        02-08-2017 18:59:59   
+LSI_SAS3i    LSI_SAS3i              Kernel        21-08-2020 13:03:28   
+luafv        UAC File Virtualizatio File System   02-10-2008 06:28:34   
+mausbhost    MA-USB Host Controller Kernel                              
+mausbip      MA-USB IP Filter Drive Kernel                              
+MbbCx        MBB Network Adapter Cl Kernel                              
+megasas2i    megasas2i              Kernel        22-01-2020 15:27:48   
+megasas35i   megasas35i             Kernel        12-01-2021 13:29:10   
+megasr       megasr                 Kernel        04-06-2013 03:32:39   
+MEIx64       Intel(R) Management En Kernel        20-03-2025 14:16:49   
+Microsoft_Bl Microsoft Bluetooth Av Kernel        18-08-2029 01:51:17   
+mlx4_bus     Mellanox ConnectX Bus  Kernel        19-06-2019 18:51:08   
+MMCSS        Multimedia Class Sched Kernel        28-02-2020 07:56:18   
+Modem        Modem                  Kernel                              
+monitor      Microsoft Monitor Clas Kernel                              
+mouclass     Mouse Class Driver     Kernel        19-02-2007 20:06:48   
+mouhid       Mouse HID Driver       Kernel        31-07-1993 14:54:56   
+mountmgr     Mount Point Manager    Kernel                              
+mpi3drvi     mpi3drvi               Kernel        17-11-2021 03:52:38   
+mpsdrv       Windows Defender Firew Kernel        23-11-2001 05:42:57   
+MRxDAV       WebDav Client Redirect File System   28-09-2027 21:04:50   
+mrxsmb       SMB MiniRedirector Wra File System   11-11-1980 10:56:50   
+mrxsmb20     SMB 2.0 MiniRedirector File System                         
+MsBridge     Microsoft MAC Bridge   Kernel                              
+Msfs         Msfs                   File System   01-01-2020 06:10:33   
+msgpiowin32  Common Driver for Butt Kernel        23-04-2001 04:27:15   
+mshidkmdf    Pass-through HID to KM Kernel        13-02-1982 03:17:08   
+mshidumdf    Pass-through HID to UM Kernel                              
+msisadrv     msisadrv               Kernel                              
+MSKSSRV      Microsoft Streaming Se Kernel        06-06-1996 06:28:08   
+MsLldp       Microsoft Link-Layer D Kernel                              
+MSPCLOCK     Microsoft Streaming Cl Kernel                              
+MSPQM        Microsoft Streaming Qu Kernel        18-07-1976 12:06:40   
+MsQuic       MsQuic                 Kernel                              
+MsQuicPrev   MSQUIC                 Kernel                              
+MsRPC        MsRPC                  Kernel        08-09-1984 08:04:09   
+MsSecCore    Microsoft Security Cor Kernel                              
+MsSecFlt     Microsoft Security Eve Kernel        22-05-2032 14:47:09   
+MsSecWfp     Microsoft Security WFP Kernel                              
+mssmbios     Microsoft System Manag Kernel                              
+MSTEE        Microsoft Streaming Te Kernel        01-06-1998 08:35:29   
+MTConfig     Microsoft Input Config Kernel        01-05-2027 12:31:13   
+Mup          Mup                    File System                         
+mvumis       mvumis                 Kernel        24-05-2014 02:09:04   
+NativeWifiP  NativeWiFi Filter      Kernel                              
+ndfltr       NetworkDirect Service  Kernel        19-06-2019 18:48:42   
+NDIS         NDIS System Driver     Kernel        03-03-1994 05:34:53   
+NdisCap      Microsoft NDIS Capture Kernel        26-09-1994 15:10:21   
+NdisImPlatfo Microsoft Network Adap Kernel        19-07-2026 20:48:20   
+NdisTapi     Remote Access NDIS TAP Kernel        21-08-2011 15:30:40   
+Ndisuio      NDIS Usermode I/O Prot Kernel                              
+NdisVirtualB Microsoft Virtual Netw Kernel                              
+NdisWan      Remote Access NDIS WAN Kernel        02-12-2008 08:27:47   
+ndiswanlegac Remote Access LEGACY N Kernel        02-12-2008 08:27:47   
+NDKPerf      NDKPerf Driver         Kernel                              
+NDKPing      NDKPing Driver         Kernel                              
+ndproxy      NDIS Proxy Driver      Kernel        26-04-1971 02:54:57   
+Ndu          Windows Network Data U Kernel                              
+NetAdapterCx Network Adapter WDF Cl Kernel        31-03-1980 12:07:37   
+NetBIOS      NetBIOS Interface      File System                         
+NetBT        NetBT                  Kernel                              
+netvsc       netvsc                 Kernel                              
+NetworkPriva Microsoft Network Priv Kernel                              
+Netwtw10     ___ Intel(R) Wireless  Kernel        01-09-2025 20:18:05   
+nhi          Thunderbolt(TM) Contro Kernel        12-12-2022 21:22:18   
+Npfs         Npfs                   File System                         
+npsvctrig    Named pipe service tri Kernel        14-05-1978 14:43:30   
+nsiproxy     NSI Proxy Service Driv Kernel        25-05-2027 12:51:10   
+Ntfs         Ntfs                   File System                         
+Null         Null                   Kernel                              
+nvdimm       Microsoft NVDIMM devic Kernel                              
+nvmedisk     Microsoft NVMe disk dr Kernel        19-11-2024 23:24:24   
+nvraid       nvraid                 Kernel        21-04-2014 23:58:42   
+nvstor       nvstor                 Kernel        22-04-2014 00:04:03   
+P9Rdr        Plan 9 Redirector Driv Kernel                              
+Parport      Parallel port driver   Kernel                              
+partmgr      Partition driver       Kernel        07-06-1975 11:37:11   
+pci          PCI Bus Driver         Kernel                              
+pciide       pciide                 Kernel        19-04-1992 21:59:15   
+pcmcia       pcmcia                 Kernel        02-03-2013 15:27:04   
+pcw          Performance Counters f Kernel        08-03-2012 17:15:49   
+pdc          pdc                    Kernel        20-10-2030 09:46:17   
+PEAUTH       PEAUTH                 Kernel                              
+percsas2i    percsas2i              Kernel        15-03-2016 06:20:11   
+percsas3i    percsas3i              Kernel        02-06-2018 03:17:02   
+PktMon       Packet Monitor Driver  Kernel        29-10-1995 23:45:25   
+PktMonApi    Packet Monitor Export  Kernel                              
+PlutonHeci   Microsoft Pluton Secur Kernel        22-02-1996 15:51:16   
+PlutonHsp2   Microsoft Pluton Servi Kernel                              
+PMDRVS       PMDRVS                 Kernel        13-08-2025 13:02:59   
+pmem         Microsoft persistent m Kernel                              
+PNPMEM       Microsoft Memory Modul Kernel        14-03-1983 01:59:43   
+portcfg      portcfg                Kernel        10-12-1995 22:29:19   
+PptpMiniport WAN Miniport (PPTP)    Kernel        12-10-2035 21:17:15   
+PRM          Microsoft PRM Driver   Kernel        25-03-2013 07:08:08   
+Processor    Processor Driver       Kernel                              
+Psched       QoS Packet Scheduler   Kernel                              
+pvscsi       pvscsi Storage Control Kernel        20-05-2021 09:25:26   
+QWAVEdrv     QWAVE driver           Kernel                              
+Ramdisk      Windows RAM Disk Drive Kernel        07-01-1999 13:39:30   
+RasAcd       Remote Access Auto Con Kernel                              
+RasAgileVpn  WAN Miniport (IKEv2)   Kernel        18-06-1995 06:22:55   
+Rasl2tp      WAN Miniport (L2TP)    Kernel                              
+RasPppoe     Remote Access PPPOE Dr Kernel                              
+RasSstp      WAN Miniport (SSTP)    Kernel        19-04-2018 07:57:25   
+rdbss        Redirected Buffering S File System   11-02-1992 23:57:17   
+rdpbus       Remote Desktop Device  Kernel                              
+RDPDR        Remote Desktop Device  Kernel                              
+rdyboost     ReadyBoost             Kernel                              
+ReFS         ReFS                   File System                         
+ReFSv1       ReFSv1                 File System   15-02-2004 10:58:41   
+RFCOMM       Bluetooth Device (RFCO Kernel                              
+rhproxy      Resource Hub proxy dri Kernel        18-01-1990 19:53:12   
+rspndr       Link-Layer Topology Di Kernel                              
+s3cap        s3cap                  Kernel        08-12-2031 01:50:38   
+sbp2port     SBP-2 Transport/Protoc Kernel                              
+scfilter     Smart card PnP Class F Kernel        25-12-1974 00:42:09   
+scmbus       Microsoft Storage Clas Kernel                              
+SD           Micro Focus Network Vi Kernel        28-11-2019 22:11:45   
+sdbus        sdbus                  Kernel                              
+SdcaHidInbox SoundWire HID Driver   Kernel        11-06-2018 03:20:24   
+SdcaMfdInbox SoundWire Audio Multif Kernel                              
+sdstor       SD Storage Port Driver Kernel        23-05-2031 18:40:46   
+SerCx        Serial UART Support Li Kernel        15-06-2000 13:35:33   
+SerCx2       Serial UART Support Li Kernel                              
+Serenum      Serenum Filter Driver  Kernel                              
+Serial       Serial port driver     Kernel        09-06-2014 05:35:31   
+sermouse     Serial Mouse Driver    Kernel                              
+sfloppy      High-Capacity Floppy D Kernel                              
+Shockprf     Shockprf               Kernel        07-08-2019 11:42:54   
+SiSRaid2     SiSRaid2               Kernel        24-09-2008 23:58:20   
+SiSRaid4     SiSRaid4               Kernel        02-10-2008 03:26:04   
+SmartSAMD    SmartSAMD              Kernel        21-02-2019 23:24:44   
+smbdirect    smbdirect              File System                         
+SmbDrv       SmbDrv                 Kernel        24-10-2022 08:47:18   
+SmbDrvI      SmbDrvI                Kernel        24-10-2022 08:51:55   
+spaceparser  spaceparser            Kernel        20-09-2025 10:53:55   
+spaceport    Storage Spaces Driver  Kernel                              
+SpbCx        Simple Peripheral Bus  Kernel        28-08-1984 23:23:48   
+srv2         Server SMB 2.xxx Drive File System                         
+srvnet       srvnet                 File System                         
+ssudmdm      SAMSUNG  Mobile USB Mo Kernel        26-09-2022 11:56:10   
+stexstor     stexstor               Kernel        27-11-2012 05:32:51   
+storahci     Microsoft Standard SAT Kernel        05-06-1980 09:26:07   
+storflt      Microsoft Hyper-V Stor Kernel        11-11-2014 00:45:24   
+stornvme     Microsoft Standard NVM Kernel                              
+storqosflt   Storage QoS Filter Dri File System   19-03-2021 16:17:34   
+storufs      Microsoft Universal Fl Kernel                              
+storvsc      storvsc                Kernel        01-09-2013 19:01:52   
+swenum       Software Bus Driver    Kernel                              
+SynTP        Synaptics TouchPad Dri Kernel        24-10-2022 08:36:41   
+Tcpip        TCP/IP Protocol Driver Kernel        13-07-2029 21:44:38   
+Tcpip6       @todo.dll,-100;Microso Kernel        13-07-2029 21:44:38   
+tcpipreg     @%SystemRoot%\System32 Kernel                              
+tdevflt      tdevflt                Kernel        28-07-2025 17:08:01   
+tdx          NetIO Legacy TDI Suppo Kernel                              
+tedrdrv      tedrdrv                File System   28-07-2025 17:19:09   
+telam        telam                  Kernel        22-01-2025 16:57:34   
+terminpt     Microsoft Remote Deskt Kernel                              
+ThermalFilte Microsoft Thermal Filt Kernel                              
+TPDIGIMN     TPDIGIMN               Kernel        07-08-2019 11:39:20   
+TPM          TPM                    Kernel        10-04-1986 02:41:06   
+TPPWRIF      TPPWRIF                Kernel        16-02-2017 10:27:36   
+TsUsbFlt     Remote Desktop USB Hub Kernel                              
+TsUsbGD      Remote Desktop Generic Kernel        20-09-1976 14:08:14   
+tsusbhub     Remote Desktop USB Hub Kernel        25-09-2013 22:25:47   
+tunnel       Microsoft Tunnel Minip Kernel                              
+UASPStor     USB Attached SCSI (UAS Kernel                              
+UcmCx0101    USB Connector Manager  Kernel        23-05-2031 16:26:24   
+UcmTcpciCx01 UCM-TCPCI KMDF Class E Kernel        31-08-2000 21:51:36   
+UcmUcsiAcpiC UCM-UCSI ACPI Client   Kernel        22-08-2037 07:10:39   
+UcmUcsiCx010 UCM-UCSI KMDF Class Ex Kernel                              
+UCPD         UCPD                   File System   25-05-1998 20:10:41   
+Ucx01000     USB Host Support Libra Kernel        29-12-2032 04:33:10   
+UdeCx        USB Device Emulation S Kernel        16-04-2023 05:15:09   
+udfs         udfs                   File System   23-09-2018 15:53:11   
+UEFI         Microsoft UEFI Driver  Kernel                              
+UevAgentDriv UevAgentDriver         File System                         
+Ufx01000     USB Function Class Ext Kernel                              
+UfxChipidea  USB Chipidea Controlle Kernel        26-12-1986 02:01:55   
+ufxsynopsys  USB Synopsys Controlle Kernel                              
+uiomap       Microsoft UIO Mapper D Kernel        10-08-2021 19:24:01   
+umbus        UMBus Enumerator Drive Kernel        30-11-2031 09:23:22   
+UmPass       Microsoft UMPass Drive Kernel                              
+UnionFS      UnionFS                File System                         
+UrsChipidea  Chipidea USB Role-Swit Kernel                              
+UrsCx01000   USB Role-Switch Suppor Kernel        31-07-2006 22:25:16   
+UrsSynopsys  Synopsys USB Role-Swit Kernel        12-12-2021 13:58:27   
+usb-platform Usb Platform Detection Kernel                              
+Usb4DeviceRo USB4 Device Router Ser Kernel        20-11-2022 06:50:04   
+Usb4HostRout USB4 Host Router Servi Kernel                              
+usbaudio     USB Audio Driver (WDM) Kernel        27-12-1975 05:30:17   
+usbaudio2    USB Audio 2.0 Service  Kernel                              
+usbccgp      Microsoft USB Generic  Kernel        24-06-2011 10:11:20   
+usbcir       eHome Infrared Receive Kernel                              
+usbehci      Microsoft USB 2.0 Enha Kernel                              
+usbhub       Microsoft USB Standard Kernel        22-10-2021 18:13:06   
+USBHUB3      SuperSpeed Hub         Kernel        17-09-1985 17:40:31   
+usbohci      Microsoft USB Open Hos Kernel        27-12-1980 06:27:53   
+usbprint     Microsoft USB PRINTER  Kernel                              
+usbser       Microsoft USB Serial D Kernel                              
+USBSTOR      USB Mass Storage Drive Kernel        04-05-2013 05:22:41   
+usbuhci      Microsoft USB Universa Kernel                              
+usbvideo     USB Video Device (WDM) Kernel        16-02-1980 11:59:42   
+USBXHCI      USB xHCI Compliant Hos Kernel                              
+vdrvroot     Microsoft Virtual Driv Kernel                              
+VerifierExt  Driver Verifier Extens Kernel                              
+vhdmp        vhdmp                  Kernel                              
+vhf          Virtual HID Framework  Kernel        21-04-1977 09:27:09   
+Vid          Vid                    Kernel                              
+VirtualRende VirtualRender          Kernel        27-09-1984 12:35:48   
+vmbus        Virtual Machine Bus    Kernel                              
+VMBusHID     VMBusHID               Kernel        09-06-2029 04:59:57   
+vmgid        Microsoft Hyper-V Gues Kernel                              
+volmgr       Volume Manager Driver  Kernel        18-11-1980 08:01:28   
+volmgrx      Dynamic Volume Manager Kernel                              
+volsnap      Volume Shadow Copy dri Kernel        11-08-1989 21:32:02   
+volume       Volume driver          Kernel                              
+vpci         Microsoft Hyper-V Virt Kernel                              
+vpnva        Cisco AnyConnect Secur Kernel        01-05-2019 20:31:32   
+vsmraid      vsmraid                Kernel        23-04-2014 00:51:41   
+VSTXRAID     VIA StorX Storage RAID Kernel        22-01-2013 00:30:28   
+vwifibus     Virtual Wireless Bus D Kernel        19-03-2019 09:40:22   
+vwififlt     Virtual WiFi Filter Dr Kernel                              
+vwifimp      Virtual WiFi Miniport  Kernel        11-03-2032 03:30:15   
+WacomPen     Wacom Serial Pen HID D Kernel        10-05-2033 09:35:26   
+wanarp       Remote Access IP ARP D Kernel                              
+wanarpv6     Remote Access IPv6 ARP Kernel                              
+wcifs        Windows Container Isol File System   17-12-2016 09:36:51   
+WdBoot       Microsoft Defender Ant Kernel        18-10-2027 01:34:52   
+Wdf01000     Kernel Mode Driver Fra Kernel        05-07-1975 02:29:12   
+WdFilter     Microsoft Defender Ant File System   06-06-2028 15:27:32   
+wdiwifi      WDI Driver Framework   Kernel        11-07-2006 06:00:32   
+WdmCompanion WdmCompanionFilter     Kernel        04-07-1987 22:52:34   
+WdNisDrv     Microsoft Defender Ant Kernel        29-09-2027 10:58:43   
+WFPLWFS      Microsoft Windows Filt Kernel        13-01-2013 08:49:05   
+Wificx       Wifi Network Adapter C Kernel        17-05-1994 16:41:58   
+WiMan        WiMan Service          Kernel        30-01-2025 18:22:09   
+WiManH       WiMan Service          Kernel        30-01-2025 18:22:21   
+WIMMount     WIMMount               File System                         
+WinAccelCx01 Microsoft Accelerator  Kernel                              
+WindowsTrust Windows Trusted Execut Kernel        07-12-2012 03:27:41   
+WindowsTrust Microsoft Windows Trus Kernel        28-11-2036 12:34:01   
+wini3ctarget Generic driver for I3C Kernel                              
+WinMad       WinMad Service         Kernel        19-06-2019 18:48:11   
+WinNat       Windows NAT Driver     Kernel        06-02-2022 14:15:55   
+WINUSB       WinUsb Driver          Kernel                              
+WinVerbs     WinVerbs Service       Kernel        19-06-2019 18:48:12   
+WmiAcpi      Microsoft Windows Mana Kernel                              
+Wof          Windows Overlay File S File System                         
+WpdUpFltr    WPD Upper Class Filter Kernel        16-02-2032 09:18:34   
+ws2ifsl      Winsock IFS Driver     Kernel                              
+wtd          wtd                    Kernel        01-06-1985 22:00:29   
+WudfPf       User Mode Driver Frame Kernel                              
+WUDFRd       Windows Driver Foundat Kernel                              
+xboxgip      Xbox Game Input Protoc Kernel                              
+xinputhid    XINPUT HID Filter Driv Kernel        17-11-1996 07:34:27   
+omnksm       Omnissa Windows Sessio Kernel        12-11-2024 03:54:56   
+Stadrv       Netskope Client Driver Kernel        06-06-2025 02:33:14   
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State           PID
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       1720
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING       4
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING       12084
+  TCP    0.0.0.0:8182           0.0.0.0:0              LISTENING       9940
+  TCP    0.0.0.0:9527           0.0.0.0:0              LISTENING       1960
+  TCP    0.0.0.0:33221          0.0.0.0:0              LISTENING       6016
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING       1448
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING       1276
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING       2252
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING       3616
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING       4872
+  TCP    0.0.0.0:49669          0.0.0.0:0              LISTENING       1448
+  TCP    0.0.0.0:49682          0.0.0.0:0              LISTENING       1408
+  TCP    127.0.0.1:2756         127.0.0.1:62522        ESTABLISHED     20372
+  TCP    127.0.0.1:7994         127.0.0.1:57130        ESTABLISHED     40756
+  TCP    127.0.0.1:7995         127.0.0.1:7996         ESTABLISHED     40756
+  TCP    127.0.0.1:7996         127.0.0.1:7995         ESTABLISHED     40756
+  TCP    127.0.0.1:9528         0.0.0.0:0              LISTENING       6316
+  TCP    127.0.0.1:16588        127.0.0.1:16589        ESTABLISHED     40740
+  TCP    127.0.0.1:16589        127.0.0.1:16588        ESTABLISHED     40740
+  TCP    127.0.0.1:16593        127.0.0.1:57130        ESTABLISHED     20804
+  TCP    127.0.0.1:16594        127.0.0.1:16595        ESTABLISHED     20804
+  TCP    127.0.0.1:16595        127.0.0.1:16594        ESTABLISHED     20804
+  TCP    127.0.0.1:19294        0.0.0.0:0              LISTENING       12144
+  TCP    127.0.0.1:22621        127.0.0.1:22622        ESTABLISHED     9940
+  TCP    127.0.0.1:22622        127.0.0.1:22621        ESTABLISHED     9940
+  TCP    127.0.0.1:57130        0.0.0.0:0              LISTENING       40740
+  TCP    127.0.0.1:57130        127.0.0.1:7994         ESTABLISHED     40740
+  TCP    127.0.0.1:57130        127.0.0.1:16593        ESTABLISHED     40740
+  TCP    127.0.0.1:62522        0.0.0.0:0              LISTENING       4212
+  TCP    127.0.0.1:62522        127.0.0.1:2756         ESTABLISHED     4212
+  TCP    192.168.1.3:139        0.0.0.0:0              LISTENING       4
+  TCP    192.168.1.3:7991       34.102.140.103:443     ESTABLISHED     6016
+  TCP    192.168.1.3:7992       104.208.16.90:443      ESTABLISHED     17412
+  TCP    192.168.1.3:10157      136.143.189.127:443    ESTABLISHED     14540
+  TCP    192.168.1.3:22864      136.143.189.127:443    ESTABLISHED     14540
+  TCP    192.168.1.3:27266      169.148.146.201:443    ESTABLISHED     19156
+  TCP    192.168.1.3:28573      20.189.173.3:443       ESTABLISHED     12796
+  TCP    192.168.1.3:28576      169.148.146.14:443     ESTABLISHED     42412
+  TCP    192.168.1.3:28579      136.143.180.171:443    ESTABLISHED     42412
+  TCP    192.168.1.3:30170      192.168.1.5:8009       ESTABLISHED     23296
+  TCP    192.168.1.3:31996      172.188.155.25:443     ESTABLISHED     14540
+  TCP    192.168.1.3:50975      192.168.1.5:8009       ESTABLISHED     14540
+  TCP    192.168.1.3:59725      136.143.191.89:443     ESTABLISHED     19156
+  TCP    192.168.1.3:59734      18.158.187.80:443      ESTABLISHED     4
+  TCP    192.168.1.3:61263      20.189.173.3:443       ESTABLISHED     12796
+  TCP    192.168.1.3:61423      98.87.45.121:443       ESTABLISHED     15412
+  TCP    [::]:135               [::]:0                 LISTENING       1720
+  TCP    [::]:445               [::]:0                 LISTENING       4
+  TCP    [::]:8182              [::]:0                 LISTENING       9940
+  TCP    [::]:49664             [::]:0                 LISTENING       1448
+  TCP    [::]:49665             [::]:0                 LISTENING       1276
+  TCP    [::]:49666             [::]:0                 LISTENING       2252
+  TCP    [::]:49667             [::]:0                 LISTENING       3616
+  TCP    [::]:49668             [::]:0                 LISTENING       4872
+  TCP    [::]:49669             [::]:0                 LISTENING       1448
+  TCP    [::]:49682             [::]:0                 LISTENING       1408
+  TCP    [::1]:42050            [::]:0                 LISTENING       38136
+  TCP    [::1]:49670            [::]:0                 LISTENING       5168
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:5994  [2603:1063:27:1::14]:443  ESTABLISHED     31976
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:7990  [2603:1063:2000::12]:443  ESTABLISHED     23296
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:8775  [2603:1063:14::10a]:443  ESTABLISHED     31976
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:8835  [2603:1063::17]:443    ESTABLISHED     18380
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:8946  [2603:1063:14::89]:443  ESTABLISHED     18380
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:20463  [2603:1063::19]:443    ESTABLISHED     31976
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:28577  [2603:1046:1402::3]:443  ESTABLISHED     39596
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:28581  [2603:1046:c06:c48::2]:443  ESTABLISHED     17412
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:31997  [2603:1046:c06:c73::2]:443  ESTABLISHED     17412
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:32003  [2603:1046:c06:c73::2]:443  ESTABLISHED     17412
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:32008  [2603:1046:c06:c73::2]:443  ESTABLISHED     17412
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:36552  [2404:6800:4003:c00::bc]:5228  ESTABLISHED     23296
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:49603  [2603:1040:a06:6::]:443  ESTABLISHED     6436
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:57017  [2603:1040:a06:6::]:443  ESTABLISHED     15592
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:57018  [2603:1061:13f0:2c07::365:590]:443  ESTABLISHED     38136
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:57020  [2603:1061:13f0:2c07::365:590]:443  ESTABLISHED     38136
+  TCP    [2401:4900:1f2c:62e6:4d17:371:238f:a85f]:57021  [2603:1061:13f0:2c1f::365:590]:443  ESTABLISHED     38136
+  UDP    0.0.0.0:123            *:*                                    1328
+  UDP    0.0.0.0:500            *:*                                    3068
+  UDP    0.0.0.0:4500           *:*                                    3068
+  UDP    0.0.0.0:5050           *:*                                    12084
+  UDP    0.0.0.0:5353           *:*                                    16064
+  UDP    0.0.0.0:5353           *:*                                    23296
+  UDP    0.0.0.0:5353           *:*                                    27004
+  UDP    0.0.0.0:5353           *:*                                    16064
+  UDP    0.0.0.0:5353           *:*                                    23296
+  UDP    0.0.0.0:5353           *:*                                    2168
+  UDP    0.0.0.0:5353           *:*                                    27004
+  UDP    0.0.0.0:33221          *:*                                    6016
+  UDP    0.0.0.0:50084          *:*                                    18380
+  UDP    0.0.0.0:51670          *:*                                    2168
+  UDP    0.0.0.0:52311          *:*                                    5404
+  UDP    0.0.0.0:58236          *:*                                    2168
+  UDP    0.0.0.0:58887          *:*                                    18380
+  UDP    0.0.0.0:61868          0.0.32.3:443                           23296
+  UDP    0.0.0.0:63895          0.0.0.2:443                            12796
+  UDP    127.0.0.1:1900         *:*                                    9260
+  UDP    127.0.0.1:49664        127.0.0.1:49664                        5884
+  UDP    127.0.0.1:49665        127.0.0.1:49665                        2604
+  UDP    127.0.0.1:52670        127.0.0.1:52670                        15132
+  UDP    127.0.0.1:54402        127.0.0.1:54402                        18952
+  UDP    127.0.0.1:61768        127.0.0.1:61768                        17412
+  UDP    127.0.0.1:62795        *:*                                    9260
+  UDP    192.168.1.3:137        *:*                                    4
+  UDP    192.168.1.3:138        *:*                                    4
+  UDP    192.168.1.3:1900       *:*                                    9260
+  UDP    192.168.1.3:59591      *:*                                    9260
+  UDP    [::]:123               *:*                                    1328
+  UDP    [::]:500               *:*                                    3068
+  UDP    [::]:4500              *:*                                    3068
+  UDP    [::]:5353              *:*                                    16064
+  UDP    [::]:5353              *:*                                    2168
+  UDP    [::]:5353              *:*                                    27004
+  UDP    [::]:5353              *:*                                    23296
+  UDP    [::]:50084             *:*                                    18380
+  UDP    [::]:51670             *:*                                    2168
+  UDP    [::]:58236             *:*                                    2168
+  UDP    [::]:58887             *:*                                    18380
+  UDP    [::]:61868             [2404:6800:4002:80f::2003]:443                  23296
+  UDP    [::]:63895             [2603:1046:c06:c8f::2]:443                  12796
+  UDP    [::1]:1900             *:*                                    9260
+  UDP    [::1]:54850            *:*                                    9260
+  UDP    [fe80::7f7d:3b1d:dc08:9c91%7]:1900  *:*                                    9260
+  UDP    [fe80::7f7d:3b1d:dc08:9c91%7]:54849  *:*                                    9260
+
+Image Name                     PID Services                                    
+========================= ======== ============================================
+System Idle Process              0 N/A                                         
+System                           4 N/A                                         
+Secure System                  140 N/A                                         
+Registry                       180 N/A                                         
+smss.exe                       860 N/A                                         
+csrss.exe                     1188 N/A                                         
+wininit.exe                   1276 N/A                                         
+csrss.exe                     1284 N/A                                         
+winlogon.exe                  1376 N/A                                         
+services.exe                  1408 N/A                                         
+LsaIso.exe                    1428 N/A                                         
+lsass.exe                     1448 EFS, KeyIso, Netlogon, SamSs, VaultSvc      
+svchost.exe                   1584 BrokerInfrastructure, DcomLaunch, PlugPlay, 
+                                   Power, SystemEventsBroker                   
+fontdrvhost.exe               1600 N/A                                         
+fontdrvhost.exe               1608 N/A                                         
+svchost.exe                   1720 RpcEptMapper, RpcSs                         
+svchost.exe                   1768 LSM                                         
+WUDFHost.exe                  1792 N/A                                         
+dwm.exe                       1904 N/A                                         
+WUDFHost.exe                  1960 N/A                                         
+svchost.exe                   2044 BDESVC                                      
+svchost.exe                    568 HvHost                                      
+svchost.exe                   1328 W32Time                                     
+svchost.exe                   1272 nsi                                         
+svchost.exe                   2168 Dnscache                                    
+svchost.exe                   2176 Dhcp                                        
+svchost.exe                   2196 TimeBrokerSvc                               
+svchost.exe                   2204 NcbService                                  
+svchost.exe                   2220 CoreMessagingRegistrar                      
+svchost.exe                   2252 Schedule                                    
+svchost.exe                   2360 ProfSvc                                     
+svchost.exe                   2444 DisplayEnhancementService                   
+svchost.exe                   2456 hidserv                                     
+WUDFHost.exe                  2508 N/A                                         
+svchost.exe                   2516 EventSystem                                 
+svchost.exe                   2596 WinHttpAutoProxySvc                         
+svchost.exe                   2604 netprofm                                    
+svchost.exe                   2696 UserManager                                 
+svchost.exe                   2872 SENS                                        
+svchost.exe                   2956 DispBrokerDesktopSvc                        
+svchost.exe                   3000 BFE, mpssvc                                 
+svchost.exe                   3008 Wcmsvc                                      
+WUDFHost.exe                  3124 N/A                                         
+igfxCUIServiceN.exe           3284 igfxCUIService2.0.0.0                       
+SynTPEnhService.exe           3328 SynTPEnhService                             
+svchost.exe                   3616 EventLog                                    
+svchost.exe                   3700 Themes                                      
+svchost.exe                   3708 SysMain                                     
+svchost.exe                   3820 AudioEndpointBuilder                        
+svchost.exe                   3828 FontCache                                   
+Memory Compression            3864 N/A                                         
+svchost.exe                   4000 Audiosrv                                    
+svchost.exe                   4084 TextInputManagementService                  
+vpnagent.exe                  4212 vpnagent                                    
+svchost.exe                   4228 StateRepository                             
+svchost.exe                   4236 DusmSvc                                     
+svchost.exe                   4288 RmSvc                                       
+svchost.exe                   4388 WlanSvc                                     
+svchost.exe                   4556 ShellHWDetection                            
+spoolsv.exe                   4872 Spooler                                     
+svchost.exe                   4908 LanmanServer                                
+svchost.exe                   3968 LanmanWorkstation                           
+svchost.exe                   5504 PhoneSvc                                    
+WorkspaceONEHubHealthMoni     5720 Workspace ONE Hub Health Monitoring Service 
+svchost.exe                   5884 iphlpsvc                                    
+armsvc.exe                    5892 AdobeARMservice                             
+TaskScheduler.exe             5900 AirwatchService                             
+BESClientHelper.exe           5912 BESClientHelper                             
+ApsInsSvc.exe                 5932 ApsInsSvc                                   
+svchost.exe                   5952 CryptSvc                                    
+svchost.exe                   5984 DiagTrack                                   
+DAX3API.exe                   5992 DolbyDAXAPI                                 
+cyserver.exe                  6016 cyserver                                    
+bf-scanner.exe                6024 BigFixScannerService                        
+svchost.exe                   6036 DPS                                         
+CSFalconService.exe           6052 CSFalconService                             
+FMService64.exe               6072 FMAPOService                                
+ibmpmsvc.exe                  6112 IBMPMSVC                                    
+esif_uf.exe                   6136 esifsvc                                     
+Lenovo.Modern.ImControlle     3672 ImControllerService                         
+svchost.exe                   3068 IKEEXT                                      
+IntelAudioService.exe         5164 IntelAudioService                           
+jhi_service.exe               5168 jhi_service                                 
+SmartStandby.exe              3840 LenovoSmartStandby                          
+LenovoVantageService.exe      5804 LenovoVantageService                        
+ApsInsMonSvc.exe              3196 ApsInsMonitorSvc                            
+MicrosoftSearchInBing.exe     2908 MicrosoftSearchInBing                       
+LITSSvc.exe                   5044 LITSSVC                                     
+RtkAudUService64.exe          4028 RtkAudioUniversalService                    
+SecureConnector.exe           6168 SecureConnector                             
+NVWatchDogService.exe         6184 NVWatchDogService                           
+TbtP2pShortcutService.exe     6252 TbtP2pShortcutService                       
+svchost.exe                   6260 Winmgmt                                     
+GoodixSessionService.exe      6316 SessionSvc                                  
+svchost.exe                   6324 TrkWks                                      
+WMIRegistrationService.ex     6376 WMIRegistrationService                      
+svchost.exe                   6436 WpnService                                  
+svchost.exe                   6444 WSAIFabricSvc                               
+xagt.exe                      6548 xagt                                        
+WmiPrvSE.exe                   696 N/A                                         
+svchost.exe                   8292 wscsvc                                      
+cortex-xdr-payload.exe        8980 N/A                                         
+cysandbox.exe                 9100 N/A                                         
+conhost.exe                   8716 N/A                                         
+svchost.exe                   9072 BITS                                        
+svchost.exe                   9260 SSDPSRV                                     
+RtkAudUService64.exe          9284 N/A                                         
+CSFalconContainer.exe         9492 N/A                                         
+CSFalconContainer.exe         9540 N/A                                         
+CSFalconContainer.exe         9568 N/A                                         
+svchost.exe                   9904 camsvc                                      
+NVServicesJ.exe               9940 N/A                                         
+AggregatorHost.exe           10104 N/A                                         
+wlanext.exe                  10404 N/A                                         
+svchost.exe                  10784 DeviceAssociationService                    
+svchost.exe                   4540 PolicyAgent                                 
+svchost.exe                   9960 webthreatdefsvc                             
+DAX3API.exe                   2272 N/A                                         
+sihost.exe                    2744 N/A                                         
+svchost.exe                   3180 CDPUserSvc_15a14c                           
+cywscsvc.exe                  3684 N/A                                         
+SynTPEnh.exe                  5040 N/A                                         
+PresentationFontCache.exe    11144 FontCache3.0.0.0                            
+svchost.exe                  10376 webthreatdefusersvc_15a14c                  
+svchost.exe                  11268 TokenBroker                                 
+svchost.exe                  11604 WpnUserService_15a14c                       
+igfxEMN.exe                  12032 N/A                                         
+svchost.exe                  12084 CDPSvc                                      
+AwWindowsIpc.exe             12132 N/A                                         
+taskhostw.exe                12188 N/A                                         
+explorer.exe                  6388 N/A                                         
+SecureConnector.exe           8856 N/A                                         
+svchost.exe                   3648 Appinfo                                     
+CsSystemTray_7.29.20108.0    11964 N/A                                         
+PowerMgr.exe                  6088 N/A                                         
+CSFalconContainer.exe         7656 N/A                                         
+CrossDeviceResume.exe         8344 N/A                                         
+ctfmon.exe                   11308 N/A                                         
+CSFalconContainer.exe         4528 N/A                                         
+RtkAudUService64.exe         12260 N/A                                         
+svchost.exe                  10304 PcaSvc                                      
+svchost.exe                  12872 cbdhsvc_15a14c                              
+ApplicationFrameHost.exe     13168 N/A                                         
+StartMenuExperienceHost.e    13200 N/A                                         
+svchost.exe                   2504 UdkUserSvc_15a14c                           
+Widgets.exe                  13060 N/A                                         
+TextInputHost.exe            11284 N/A                                         
+svchost.exe                  14128 NPSMSvc_15a14c                              
+tlaworker.exe                 7028 N/A                                         
+SecurityHealthSystray.exe     2768 N/A                                         
+tlaworker.exe                15028 N/A                                         
+tlaworker.exe                 4868 N/A                                         
+tlaworker.exe                  692 N/A                                         
+tlaworker.exe                 8392 N/A                                         
+tlaworker.exe                 4184 N/A                                         
+tlaworker.exe                 6708 N/A                                         
+tlaworker.exe                 8852 N/A                                         
+svchost.exe                  13688 OneSyncSvc_15a14c,                          
+                                   PimIndexMaintenanceSvc_15a14c,              
+                                   UnistoreSvc_15a14c, UserDataSvc_15a14c      
+SecurityHealthService.exe    13208 SecurityHealthService                       
+WidgetService.exe             4568 N/A                                         
+msedgewebview2.exe           13780 N/A                                         
+svchost.exe                   7864 InventorySvc                                
+msedgewebview2.exe            5688 N/A                                         
+svchost.exe                   5100 LicenseManager                              
+svchost.exe                  14216 lfsvc                                       
+msedgewebview2.exe            9132 N/A                                         
+msedgewebview2.exe           12524 N/A                                         
+msedgewebview2.exe            5596 N/A                                         
+AWACMClient.exe              15412 N/A                                         
+conhost.exe                  16036 N/A                                         
+svchost.exe                   9860 StorSvc                                     
+svchost.exe                   4904 UsoSvc                                      
+cytray.exe                   13844 N/A                                         
+AppActions.exe               16840 N/A                                         
+ws1etlm.exe                  12736 ws1etlm                                     
+svchost.exe                   7616 whesvc                                      
+cysandbox.exe                13872 N/A                                         
+ksmNotifier.exe               8328 OmnKsmNotifier                              
+cysandbox.exe                 8092 N/A                                         
+svchost.exe                  13556 InstallService                              
+WmiApSrv.exe                 17776 wmiApSrv                                    
+ws1etlmu.exe                 18008 N/A                                         
+conhost.exe                  16684 N/A                                         
+MoUsoCoreWorker.exe          18464 N/A                                         
+LenovoVantage-(VantageCor    19292 N/A                                         
+AdobeCollabSync.exe          19028 N/A                                         
+AdobeCollabSync.exe          12144 N/A                                         
+vpnui.exe                    20372 N/A                                         
+xagtnotif.exe                18116 N/A                                         
+jusched.exe                  18244 N/A                                         
+jucheck.exe                  23340 N/A                                         
+ShellExperienceHost.exe      23268 N/A                                         
+RuntimeBroker.exe            10540 N/A                                         
+chrome.exe                   16064 N/A                                         
+chrome.exe                   22804 N/A                                         
+chrome.exe                   23296 N/A                                         
+chrome.exe                   24716 N/A                                         
+RuntimeBroker.exe             2496 N/A                                         
+chrome.exe                    7924 N/A                                         
+svchost.exe                   5052 gpsvc                                       
+svchost.exe                  17600 DsSvc                                       
+svchost.exe                  20580 DoSvc                                       
+chrome.exe                   10640 N/A                                         
+chrome.exe                   11936 N/A                                         
+svchost.exe                  17224 WebClient                                   
+svchost.exe                  22808 PrintWorkflowUserSvc_15a14c                 
+msedgewebview2.exe           19600 N/A                                         
+unsecapp.exe                 30300 N/A                                         
+taskhostw.exe                 3152 N/A                                         
+chrome.exe                   19232 N/A                                         
+chrome.exe                   13764 N/A                                         
+OfficeClickToRun.exe         31624 ClickToRunSvc                               
+AppVShNotify.exe             21696 N/A                                         
+OUTLOOK.EXE                  17412 N/A                                         
+dllhost.exe                   4700 N/A                                         
+EXCEL.EXE                    18952 N/A                                         
+aimgr.exe                    33732 N/A                                         
+ai.exe                       22448 N/A                                         
+msedgewebview2.exe           13824 N/A                                         
+msedgewebview2.exe           26656 N/A                                         
+msedgewebview2.exe           12796 N/A                                         
+msedgewebview2.exe           19940 N/A                                         
+msedgewebview2.exe           15564 N/A                                         
+splwow64.exe                 21864 N/A                                         
+SearchIndexer.exe              100 WSearch                                     
+chrome.exe                   22288 N/A                                         
+chrome.exe                   29144 N/A                                         
+msedgewebview2.exe           34060 N/A                                         
+chrome.exe                   30712 N/A                                         
+svchost.exe                   5208 SensorService                               
+RuntimeBroker.exe            11112 N/A                                         
+Microsoft.AAD.BrokerPlugi    21020 N/A                                         
+smartscreen.exe              34500 N/A                                         
+svchost.exe                   2880 WdiServiceHost                              
+svchost.exe                  12768 SstpSvc                                     
+svchost.exe                  25548 DevicesFlowUserSvc_15a14c                   
+svchost.exe                   8416 RasMan                                      
+svchost.exe                    844 DevQueryBroker                              
+WindowsPackageManagerServ    20860 N/A                                         
+notepad++.exe                24060 N/A                                         
+LenovoVantage-(GenericMes    32652 N/A                                         
+backgroundTaskHost.exe       30868 N/A                                         
+PhoneExperienceHost.exe      14640 N/A                                         
+WINWORD.EXE                  15132 N/A                                         
+ai.exe                       35788 N/A                                         
+Microsoft.Notes.exe          35836 N/A                                         
+RuntimeBroker.exe            17704 N/A                                         
+backgroundTaskHost.exe       36172 N/A                                         
+ai.exe                       29760 N/A                                         
+LenovoVantage-(LenovoSyst    36528 N/A                                         
+powershell.exe               32412 N/A                                         
+conhost.exe                  24392 N/A                                         
+IntelGraphicsSoftware.Ser    19324 IntelGraphicsSoftwareService                
+PresentMonService.exe        28172 N/A                                         
+conhost.exe                  36116 N/A                                         
+backgroundTaskHost.exe       33844 N/A                                         
+msedge.exe                   27004 N/A                                         
+msedge.exe                   37160 N/A                                         
+msedge.exe                   14540 N/A                                         
+msedge.exe                   22320 N/A                                         
+msedge.exe                   15484 N/A                                         
+msedge.exe                    8696 N/A                                         
+msedge.exe                   31928 N/A                                         
+ai.exe                       25764 N/A                                         
+chrome.exe                   13224 N/A                                         
+msedge.exe                   33524 N/A                                         
+tphkload.exe                 31388 TPHKLOAD                                    
+tposd.exe                    31068 N/A                                         
+shtctky.exe                  35608 N/A                                         
+backgroundTaskHost.exe       29676 N/A                                         
+ms-teams.exe                  4052 N/A                                         
+RuntimeBroker.exe            20964 N/A                                         
+msedgewebview2.exe           27820 N/A                                         
+msedgewebview2.exe           23688 N/A                                         
+msedgewebview2.exe           31976 N/A                                         
+msedgewebview2.exe           30232 N/A                                         
+msedgewebview2.exe           36604 N/A                                         
+ms-teams.exe                 18380 N/A                                         
+msedgewebview2.exe            5072 N/A                                         
+WUDFHost.exe                 29072 N/A                                         
+UDClientService.exe           5876 UDCService                                  
+AppProvisioningPlugin.exe    13148 N/A                                         
+conhost.exe                  25320 N/A                                         
+chrome.exe                    7104 N/A                                         
+dllhost.exe                  11652 N/A                                         
+backgroundTaskHost.exe       31396 N/A                                         
+chrome.exe                   35120 N/A                                         
+msedgewebview2.exe           26148 N/A                                         
+msedge.exe                   34176 N/A                                         
+msedgewebview2.exe           20356 N/A                                         
+OneDrive.exe                 15592 N/A                                         
+OneDrive.Sync.Service.exe    38136 N/A                                         
+FileSyncHelper.exe           18184 FileSyncHelper                              
+msedgewebview2.exe           22464 N/A                                         
+ai.exe                        1848 N/A                                         
+msoadfsb.exe                 14048 N/A                                         
+chrome.exe                   35336 N/A                                         
+FileCoAuth.exe               23948 N/A                                         
+RuntimeBroker.exe            40248 N/A                                         
+SearchHost.exe                9428 N/A                                         
+msedgewebview2.exe           42728 N/A                                         
+msedgewebview2.exe           40696 N/A                                         
+msedgewebview2.exe           14608 N/A                                         
+msedgewebview2.exe           42464 N/A                                         
+msedgewebview2.exe           31532 N/A                                         
+msedgewebview2.exe           13972 N/A                                         
+SystemSettings.exe           31060 N/A                                         
+svchost.exe                  20896 bthserv                                     
+backgroundTaskHost.exe       38232 N/A                                         
+WINWORD.EXE                  33160 N/A                                         
+chrome.exe                    4140 N/A                                         
+msedgewebview2.exe           18416 N/A                                         
+chrome.exe                   34344 N/A                                         
+BESClient.exe                 5404 BESClient                                   
+BESClientUI.exe              34468 N/A                                         
+svchost.exe                    688 AppXSvc                                     
+ms-teamsupdate.exe           19580 N/A                                         
+chrome.exe                   28188 N/A                                         
+chrome.exe                   19328 N/A                                         
+chrome.exe                   17720 N/A                                         
+chrome.exe                   20540 N/A                                         
+chrome.exe                   21304 N/A                                         
+svchost.exe                  40540 WaaSMedicSvc                                
+msedgewebview2.exe           41872 N/A                                         
+chrome.exe                    4144 N/A                                         
+chrome.exe                    9996 N/A                                         
+LockApp.exe                  23620 N/A                                         
+RuntimeBroker.exe            20576 N/A                                         
+chrome.exe                   37136 N/A                                         
+EXCEL.EXE                    12456 N/A                                         
+svchost.exe                  30948 WdiSystemHost                               
+svchost.exe                  17696 AppMgmt                                     
+agent_ui.exe                 38760 N/A                                         
+WindowsTerminal.exe          41816 N/A                                         
+Notepad.exe                  16780 N/A                                         
+cmd.exe                      29232 N/A                                         
+conhost.exe                  18768 N/A                                         
+OpenConsole.exe              42512 N/A                                         
+stAgentSvc.exe               40740 stAgentSvc                                  
+stAgentUI.exe                20804 N/A                                         
+WmiPrvSE.exe                 35232 N/A                                         
+svchost.exe                  26248 WFDSConMgrSvc                               
+svchost.exe                  32604 lmhosts                                     
+msedge.exe                   34744 N/A                                         
+msedge.exe                   34356 N/A                                         
+ZAService.exe                 4464 Zoho Assist-Remote Support                  
+agent.exe                    19156 N/A                                         
+agent.exe                    15532 N/A                                         
+agent_ui.exe                 24292 N/A                                         
+SessionAudit.exe             18344 N/A                                         
+conhost.exe                  10992 N/A                                         
+Lenovo.Modern.ImControlle     1800 N/A                                         
+LenovoVantage-(GenericTel    38208 N/A                                         
+ZAFileTransfer.exe           42412 N/A                                         
+ZAFileTransfer.exe           35156 N/A                                         
+SearchProtocolHost.exe       39596 N/A                                         
+SearchFilterHost.exe         19644 N/A                                         
+chrome.exe                   31468 N/A                                         
+chrome.exe                   37792 N/A                                         
+chrome.exe                   20196 N/A                                         
+SecureConnector.exe          26208 N/A                                         
+nsdiag.exe                   40756 N/A                                         
+SearchProtocolHost.exe        9200 N/A                                         
+conhost.exe                  23460 N/A                                         
+WmiPrvSE.exe                  2328 N/A                                         
+ShellHost.exe                25648 N/A                                         
+WmiPrvSE.exe                 18616 N/A                                         
+tasklist.exe                 37316 N/A                                         
+conhost.exe                  15088 N/A                                         
+
+       MTU  MediaSenseState      Bytes In     Bytes Out  Interface
+----------  ---------------  ------------  ------------  -------------
+4294967295                1             0        244462  Loopback Pseudo-Interface 1
+      1500                1     184742436      77500859  Wi-Fi
+      1500                5             0             0  Local Area Connection* 3
+      1500                5             0             0  Local Area Connection* 4
+

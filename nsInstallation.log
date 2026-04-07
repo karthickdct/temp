@@ -1,0 +1,305 @@
+2025/02/13 12:48:05.081 nsInstallerHelper p2dcc t7328 info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:05.081 nsInstallerHelper p2dcc t7328 info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:05.081 nsInstallerHelper p2dcc t7328 info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:05.081 nsInstallerHelper p2dcc t7328 info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:05.081 nsInstallerHelper p2dcc t7328  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:05.088 nsInstallerHelper p2dcc t7328  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:06.746 nsInstallerHelper p2dcc t98f8 info config.cpp:6271 Config detecting proxy using URL https://addon-concentrix.eu.goskope.com
+2025/02/13 12:48:06.752 nsInstallerHelper p2dcc t98f8 info impersonate.cpp:43 nsImpersonate Current user: SYSTEM
+2025/02/13 12:48:06.754 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:06.754 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:06.756 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:06.757 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:06.764 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:121 launchApp IsSessionActive: Session id 1, state 0
+2025/02/13 12:48:06.764 nsInstallerHelper p2dcc t98f8 debug launchApp.cpp:90 launchApp An active user with session ID 1 found.
+2025/02/13 12:48:06.764 nsInstallerHelper p2dcc t98f8 info impersonate.cpp:69 nsImpersonate Impersonated as user(1, 00000404): rpradeepa
+2025/02/13 12:48:06.797 nsInstallerHelper p2dcc t98f8 info proxy.cpp:72 nsUtil Proxy settings: auto detect 1, PAC (null), static (null)
+2025/02/13 12:48:06.811 nsInstallerHelper p2dcc t98f8 warn proxy.cpp:155 nsUtil Failed to auto detect proxy or download PAC file, error 12180
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 warn proxy.cpp:155 nsUtil Failed to auto detect proxy or download PAC file, error 12180
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 info impersonate.cpp:80 nsImpersonate Impersonated user(1, 00000404) is reverted.
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 info config.cpp:6287 Config System proxy configuration Detected , System proxy Count 0,Pac Server Host N/A
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 info proxyUtils.cpp:1017 proxyUtils User configured reachable proxy count 0
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 info config.cpp:6359 Config Total active proxy Count 0, Active Proxy List : 
+ Total proxy Count 0, Full Proxy List :
+2025/02/13 12:48:08.825 nsInstallerHelper p2dcc t98f8 info config.cpp:7319 Config Posting log msg: "InstallerHelper::Win client installation started with command line option, ver: 117.1.4.2157"
+2025/02/13 12:48:09.770 nsInstallerHelper p2dcc t98f8 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 0
+2025/02/13 12:48:09.770 nsInstallerHelper p2dcc t98f8 debug peer.cpp:330 peer peer cert verify err: 19, errMsg: self signed certificate in certificate chain, depth: 2, subject: /OU=GlobalSign Root CA - R3/O=GlobalSign/CN=GlobalSign
+2025/02/13 12:48:10.004 nsInstallerHelper p2dcc t98f8 debug peer.cpp:89 peer Found trusted CA, infoStatus: 0x100
+2025/02/13 12:48:10.005 nsInstallerHelper p2dcc t98f8 debug peer.cpp:338 peer verifyCertCA returns 1
+2025/02/13 12:48:10.005 nsInstallerHelper p2dcc t98f8 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:10.005 nsInstallerHelper p2dcc t98f8 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:10.005 nsInstallerHelper p2dcc t98f8 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:10.979 nsInstallerHelper p2dcc t98f8 debug nsHTTPClient.cpp:593 downloader 200 OK received
+2025/02/13 12:48:10.995 nsInstallerHelper p2dcc t98f8 debug nsHTTPClient.cpp:742 downloader HTTP post returned success
+2025/02/13 12:48:10.995 nsInstallerHelper p2dcc t98f8 info config.cpp:7347 Config log msg posted successfully
+2025/02/13 12:48:11.002 nsInstallerHelper p2dcc t98f8 info config.cpp:1463 Config nsuserconfig.json generated successfully
+2025/02/13 12:48:11.002 nsInstallerHelper p2dcc t98f8 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 debug registry.cpp:371 registry RegOpenKeyEx failed to open key: SOFTWARE\Netskope\PersistentSettings, flag: 256, err: 2
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info config.cpp:713 Config m_enablePerUserConfig: 1
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info config.cpp:716 Config m_perUserConfigLocation: 
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info config.cpp:739 Config m_autoUpdate: 1
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info config.cpp:744 Config m_deviceToken: 
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info FailCloseConfig.cpp:73 FailCloseConfig userconfig failcloseDisable: 0
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info FailCloseConfig.cpp:80 FailCloseConfig userconfig failcloseDisableForNPA: 0
+2025/02/13 12:48:11.680 nsInstallerHelper p2dcc t39f4 info config.cpp:517 Config tenant config location: C:\ProgramData\netskope\stagent
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4 info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:11.696 nsInstallerHelper p2dcc t39f4  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:12.356 nsInstallerHelper p2dcc t1dac info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:12.358 nsInstallerHelper p2dcc t1dac info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:12.360 nsInstallerHelper p2dcc t1dac info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:12.360 nsInstallerHelper p2dcc t1dac info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:12.360 nsInstallerHelper p2dcc t1dac info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:12.360 nsInstallerHelper p2dcc t1dac  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:12.360 nsInstallerHelper p2dcc t1dac  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:37.278 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:441 driverinstall InstallSTDriver called, Version: 117.1.4.2157
+2025/02/13 12:48:37.278 nsInstallerHelper p2dcc t2e00 info utils.cpp:106 DriverInstallCAUtil Utility is running on Wow 64 bit
+2025/02/13 12:48:37.280 nsInstallerHelper p2dcc t2e00 info utils.cpp:24 DriverInstallCAUtil Windows version major 11
+2025/02/13 12:48:37.282 nsInstallerHelper p2dcc t2e00 info version.cpp:447 nsUtils Processor architecture is x64
+2025/02/13 12:48:37.282 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:467 driverinstall Driver install is running on 64 bit
+2025/02/13 12:48:37.474 nsInstallerHelper p2dcc t2e00 debug registry.cpp:371 registry RegOpenKeyEx failed to open key: SYSTEM\CurrentControlSet\Services\Stadrv\Instances, flag: 256, err: 2
+2025/02/13 12:48:37.476 nsInstallerHelper p2dcc t2e00 info registry.cpp:543 registry Added value: DefaultInstance to registry key: SYSTEM\CurrentControlSet\Services\Stadrv\Instances
+2025/02/13 12:48:37.476 nsInstallerHelper p2dcc t2e00 debug registry.cpp:371 registry RegOpenKeyEx failed to open key: SYSTEM\CurrentControlSet\Services\Stadrv\Instances\stAgentSelfProtection, flag: 256, err: 2
+2025/02/13 12:48:37.483 nsInstallerHelper p2dcc t2e00 info registry.cpp:543 registry Added value: Altitude to registry key: SYSTEM\CurrentControlSet\Services\Stadrv\Instances\stAgentSelfProtection
+2025/02/13 12:48:37.485 nsInstallerHelper p2dcc t2e00 debug registry.cpp:379 registry RegGetValue failed to read value: Flags, flag: 256, err: 2
+2025/02/13 12:48:37.487 nsInstallerHelper p2dcc t2e00 info registry.cpp:697 registry Added value: Flags to registry key: SYSTEM\CurrentControlSet\Services\Stadrv\Instances\stAgentSelfProtection
+2025/02/13 12:48:37.487 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:268 driverinstall service created for C:\PROGRA~2\Netskope\STAgent\win10\stadrv6x64.sys
+2025/02/13 12:48:37.493 nsInstallerHelper p2dcc t2e00 debug registry.cpp:638 registry Flushed registry key: SYSTEM\CurrentControlSet\Services\Stadrv to disk
+2025/02/13 12:48:37.495 nsInstallerHelper p2dcc t2e00 critical DriverInstall.cpp:305 driverinstall ControlService  SERVICE_CONTROL_INTERROGATE failed (1062)
+2025/02/13 12:48:37.497 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:308 driverinstall driver status: 1
+2025/02/13 12:48:37.651 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:333 driverinstall stadrv service starting....
+2025/02/13 12:48:37.651 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:347 driverinstall stadrv status: 4
+2025/02/13 12:48:37.651 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:402 driverinstall Service started successfully.
+2025/02/13 12:48:37.651 nsInstallerHelper p2dcc t2e00 info DriverInstall.cpp:504 driverinstall InstallSTDriver successfully finished
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00 info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00 info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00 info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00 info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:37.658 nsInstallerHelper p2dcc t2e00  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:40.081 nsInstallerHelper p2dcc t5e30 info utils.cpp:106 DriverInstallCAUtil Utility is running on Wow 64 bit
+2025/02/13 12:48:40.087 nsInstallerHelper p2dcc t5e30 info nsWinSvcCtrl.cpp:704 nsWinServiceControl OpenService failed 1060, service is not created yet
+2025/02/13 12:48:40.294 nsInstallerHelper p2dcc t5e30 info nsWinSvcCtrl.cpp:103 nsWinServiceControl service: stAgentSvc created successfully
+2025/02/13 12:48:40.305 nsInstallerHelper p2dcc t5e30 debug registry.cpp:638 registry Flushed registry key: SYSTEM\CurrentControlSet\Services\stAgentSvc to disk
+2025/02/13 12:48:40.312 nsInstallerHelper p2dcc t5e30 info nsWinSvcCtrl.cpp:632 nsWinServiceControl DACL is getting updated for Administrators
+2025/02/13 12:48:40.328 nsInstallerHelper p2dcc t5e30 info nsWinSvcCtrl.cpp:669 nsWinServiceControl Service DACL updated successfully
+2025/02/13 12:48:46.329 nsInstallerHelper p2dcc t5e30 info nsWinSvcCtrl.cpp:401 nsWinServiceControl service: stAgentSvc started successfully
+2025/02/13 12:48:46.331 nsInstallerHelper p2dcc t5e30 info CustomAction.cpp:1809 nsInstallerHelper stAgentSvc installed and started successfully.
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30 info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30 info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30 info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30 info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:46.335 nsInstallerHelper p2dcc t5e30  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:51.293 nsInstallerHelper p2dcc t3798 debug registry.cpp:371 registry RegOpenKeyEx failed to open key: SOFTWARE\Netskope\PersistentSettings, flag: 256, err: 2
+2025/02/13 12:48:51.294 nsInstallerHelper p2dcc t3798 info config.cpp:713 Config m_enablePerUserConfig: 1
+2025/02/13 12:48:51.296 nsInstallerHelper p2dcc t3798 info config.cpp:716 Config m_perUserConfigLocation: 
+2025/02/13 12:48:51.296 nsInstallerHelper p2dcc t3798 info config.cpp:739 Config m_autoUpdate: 1
+2025/02/13 12:48:51.298 nsInstallerHelper p2dcc t3798 info config.cpp:744 Config m_deviceToken: 
+2025/02/13 12:48:51.298 nsInstallerHelper p2dcc t3798 info FailCloseConfig.cpp:73 FailCloseConfig userconfig failcloseDisable: 0
+2025/02/13 12:48:51.300 nsInstallerHelper p2dcc t3798 info FailCloseConfig.cpp:80 FailCloseConfig userconfig failcloseDisableForNPA: 0
+2025/02/13 12:48:51.300 nsInstallerHelper p2dcc t3798 info config.cpp:517 Config tenant config location: C:\ProgramData\netskope\stagent
+2025/02/13 12:48:51.384 nsInstallerHelper p2dcc t3798 debug flushDns.cpp:129 nsUtils Computer Name: RPRADEEPA-LP
+2025/02/13 12:48:51.384 nsInstallerHelper p2dcc t3798 warn osUtils.cpp:389 nsUtil CoInitsecurity already init
+2025/02/13 12:48:51.537 nsInstallerHelper p2dcc t3798 debug osUtils.cpp:417 nsUtil Connected to ROOT\CIMV2 WMI namespace
+2025/02/13 12:48:51.595 nsInstallerHelper p2dcc t3798 debug registry.cpp:379 registry RegGetValue failed to read value: MachineGuid, flag: 512, err: 2
+2025/02/13 12:48:51.595 nsInstallerHelper p2dcc t3798 info deviceInfo.cpp:248 deviceInfo DeviceIdNew, nsDeviceUidNew: [4CC33D7A-1471-676D-0CB4-7B876B3D0B42]
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info deviceInfo.cpp:89 deviceInfo Device Make: LENOVO
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info deviceInfo.cpp:142 deviceInfo Device Model: 20X1S10J00
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info deviceInfo.cpp:257 deviceInfo DeviceId, nsDeviceUid: [FC16909C-5B76-B3D7-F35D-DBF3ED66AB61]
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info deviceInfo.cpp:261 deviceInfo DeviceId, managementID: [74142445E682FA40BE8DC81B8643D277]
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/devconfig.json, err:2
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 info config.cpp:10285 Config failed to read file C:\ProgramData\netskope\stagent/devconfig.json
+2025/02/13 12:48:51.611 nsInstallerHelper p2dcc t3798 debug mergeConfig.cpp:37 Config Internal config file not found
+2025/02/13 12:48:51.629 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:283 nsUtils filesystem::exists failed, error 2, file C:\ProgramData\netskope\stagent/nsconfig.json.enc
+2025/02/13 12:48:51.631 nsInstallerHelper p2dcc t3798 debug integritycheck.cpp:97 integritycheck digest: 634b99940b227d0a0139aa42962535f4d6081135.
+2025/02/13 12:48:51.633 nsInstallerHelper p2dcc t3798 info config.cpp:958 Config Client config is validated, len 3009
+2025/02/13 12:48:51.633 nsInstallerHelper p2dcc t3798 info config.cpp:1031 Config device subjson present in config file
+2025/02/13 12:48:51.633 nsInstallerHelper p2dcc t3798 debug config.cpp:1044 Config update device detail with old timestamp
+2025/02/13 12:48:51.633 nsInstallerHelper p2dcc t3798 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:51.633 nsInstallerHelper p2dcc t3798 info config.cpp:1187 Config DEM client status data report enabled=0, heartbeat enabled=1, event forwarder=
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 debug config.cpp:1197 Config DEM DP Route Control Interval = 0
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 info config.cpp:1220 Config failed to read external proxy configuration: No such node (clientConfig.externalProxy)
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 debug SteeringConfig.cpp:243 SteeringConfig reading steering config file: C:\ProgramData\netskope\stagent/data/nssteering.json
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:90 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nssteering.json, err: 2
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 error SteeringConfig.cpp:247 SteeringConfig Failed to read steering config file.
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 error config.cpp:4402 Config failed to read steering config file
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 debug config.cpp:4131 Config reading root ca cert file: C:\ProgramData\netskope\stagent/data/nscacert.pem
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nscacert.pem, err:2
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 error config.cpp:4408 Config failed to read ca cert file
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 debug config.cpp:4174 Config reading tenant cert file: C:\ProgramData\netskope\stagent/data/nstenantcert.pem
+2025/02/13 12:48:51.643 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nstenantcert.pem, err:2
+2025/02/13 12:48:51.659 nsInstallerHelper p2dcc t3798 error config.cpp:4414 Config failed to read tenant cert file
+2025/02/13 12:48:51.659 nsInstallerHelper p2dcc t3798 debug config.cpp:4303 Config reading exception list file: C:\ProgramData\netskope\stagent/data/nsexception.json
+2025/02/13 12:48:51.661 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsexception.json, err:2
+2025/02/13 12:48:51.663 nsInstallerHelper p2dcc t3798 error config.cpp:4306 Config Failed to read exception list file.
+2025/02/13 12:48:51.663 nsInstallerHelper p2dcc t3798 error config.cpp:4419 Config failed to read exception list file
+2025/02/13 12:48:51.665 nsInstallerHelper p2dcc t3798 debug config.cpp:4224 Config reading bypass list file: C:\ProgramData\netskope\stagent/data/nsbypass.json
+2025/02/13 12:48:51.665 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsbypass.json, err:2
+2025/02/13 12:48:51.668 nsInstallerHelper p2dcc t3798 error config.cpp:4227 Config Failed to read bypass list file.
+2025/02/13 12:48:51.668 nsInstallerHelper p2dcc t3798 error config.cpp:4435 Config failed to read bypass list file
+2025/02/13 12:48:51.668 nsInstallerHelper p2dcc t3798 debug config.cpp:4365 Config reading deviceidrules file: C:\ProgramData\netskope\stagent/data/nsdeviceid.json
+2025/02/13 12:48:51.668 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsdeviceid.json, err:2
+2025/02/13 12:48:51.673 nsInstallerHelper p2dcc t3798 error config.cpp:4440 Config Failed to read deviceId rules file
+2025/02/13 12:48:51.673 nsInstallerHelper p2dcc t3798 debug config.cpp:4264 Config reading bypass category list file: C:\ProgramData\netskope\stagent/data/nsbypasscat.json
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsbypasscat.json, err:2
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4267 Config Failed to read  byapass category list file.
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4449 Config failed to read category list file
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 debug config.cpp:4356 Config reading overlapping domains file: C:\ProgramData\netskope\stagent/data/nsoverlap.json
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsoverlap.json, err:2
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4454 Config Failed to read overlapping domains file
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 debug config.cpp:4382 Config reading nstunnelPolicy.json: C:\ProgramData\netskope\stagent/data/nstunnelpolicy.json
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nstunnelpolicy.json, err:2
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4459 Config Failed to read nstunnelPolicy.json file
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 debug config.cpp:4185 Config reading steering list file: C:\ProgramData\netskope\stagent/data/nssteering.json
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nssteering.json, err:2
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4188 Config Failed to read steering list file.
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4464 Config Failed to read nsSteering.json file
+2025/02/13 12:48:51.675 nsInstallerHelper p2dcc t3798 error config.cpp:4470 Config nsgw info not available
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info config.cpp:559 Config setting STA user agent: hostname: RPRADEEPA-LP
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info config.cpp:565 Config setting STA user agent: OS version: 11.0
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info version.cpp:447 nsUtils Processor architecture is x64
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info config.cpp:593 Config setting STA user agent: Windows NT 11.0 x64;Netskope ST Agent 117.1.4.2157;RPRADEEPA-LP
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/nsidpconfig.json, err:2
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 info idpConfig.cpp:72 idpConfig failed to read nsidpconfig.json file, C:\ProgramData\netskope\stagent/nsidpconfig.json
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:121 launchApp IsSessionActive: Session id 1, state 0
+2025/02/13 12:48:51.690 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:90 launchApp An active user with session ID 1 found.
+2025/02/13 12:48:51.706 nsInstallerHelper p2dcc t3798 info config.cpp:10021 Config createUserConfig: using default m_perUserConfigLocation: %APPDATA%\Netskope\STAgent
+2025/02/13 12:48:51.706 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.706 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 info config.cpp:10054 Config createUserConfig: SessionId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 info impersonate.cpp:43 nsImpersonate Current user: SYSTEM
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.723 nsInstallerHelper p2dcc t3798 info impersonate.cpp:69 nsImpersonate Impersonated as user(1, 00000740): rpradeepa
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 info impersonate.cpp:80 nsImpersonate Impersonated user(1, 00000740) is reverted.
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 info config.cpp:8913 Config sessId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 info impersonate.cpp:43 nsImpersonate Current user: SYSTEM
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.738 nsInstallerHelper p2dcc t3798 info impersonate.cpp:69 nsImpersonate Impersonated as user(1, 00000740): rpradeepa
+2025/02/13 12:48:51.757 nsInstallerHelper p2dcc t3798 info config.cpp:9071 Config [sessId 1] userStatus: 1
+2025/02/13 12:48:51.757 nsInstallerHelper p2dcc t3798 info config.cpp:9074 Config [sessId 1] npaUserStatus: 1
+2025/02/13 12:48:51.757 nsInstallerHelper p2dcc t3798 info config.cpp:9077 Config [sessId 1] TunnelID: 
+2025/02/13 12:48:51.757 nsInstallerHelper p2dcc t3798 info config.cpp:9080 Config [sessId 1] clientStatus: 1
+2025/02/13 12:48:51.761 nsInstallerHelper p2dcc t3798 info config.cpp:9083 Config [sessId 1] npaClientStatus: 1
+2025/02/13 12:48:51.761 nsInstallerHelper p2dcc t3798 info config.cpp:9086 Config [sessId 1]  Last tunnelStatus: 0
+2025/02/13 12:48:51.764 nsInstallerHelper p2dcc t3798 info config.cpp:9089 Config [sessId 1]  Last npaStatus: 6
+2025/02/13 12:48:51.764 nsInstallerHelper p2dcc t3798 info config.cpp:9093 Config [sessId 1] Last dcStatus: unknown
+2025/02/13 12:48:51.764 nsInstallerHelper p2dcc t3798 info config.cpp:9097 Config [sessId 1] Last custom dcStatus: unknown
+2025/02/13 12:48:51.764 nsInstallerHelper p2dcc t3798 info config.cpp:9101 Config [sessId 1] Last custom dcStatusId: -1
+2025/02/13 12:48:51.764 nsInstallerHelper p2dcc t3798 info config.cpp:9105 Config [sessId 1, userEmail=]  failCloseStatus: 1
+2025/02/13 12:48:51.770 nsInstallerHelper p2dcc t3798 debug eventCache.cpp:35 eventCache EventCache file path C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/eventcache.json
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 debug integritycheck.cpp:97 integritycheck digest: c47feade9f8742664665933ebc543a7dc6f15191.
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 info eventCache.cpp:72 eventCache Error reading eventscache.json: No such node (1)
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 info userConfig.h:283 UserConfig [sessId 1] fail close reset
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 debug PostureCheck.cpp:135 PostureCheck no record found for session: 1
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 info impersonate.cpp:80 nsImpersonate Impersonated user(1, 00000740) is reverted.
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 info impersonate.cpp:43 nsImpersonate Current user: SYSTEM
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.772 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.786 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.786 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info impersonate.cpp:69 nsImpersonate Impersonated as user(1, 00000740): rpradeepa
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:283 nsUtils filesystem::exists failed, error 2, file C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json.enc
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info branding.cpp:52 branding Encryption config 0 -- -1
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info branding.cpp:64 branding Encryption configuration is disabled by default
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json, err:2
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 error config.cpp:767 Config Failed to read branding file C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 error config.cpp:346 Config valid branding file not found
+2025/02/13 12:48:51.790 nsInstallerHelper p2dcc t3798 info impersonate.cpp:80 nsImpersonate Impersonated user(1, 00000740) is reverted.
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 info impersonate.cpp:43 nsImpersonate Current user: SYSTEM
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:206 launchApp current user: SYSTEM, sid: S-1-5-18
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:219 launchApp Wellknown SID for user LOCAL SYSTEM: S-1-5-18
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:121 launchApp IsSessionActive: Session id 1, state 0
+2025/02/13 12:48:51.802 nsInstallerHelper p2dcc t3798 debug launchApp.cpp:90 launchApp An active user with session ID 1 found.
+2025/02/13 12:48:51.823 nsInstallerHelper p2dcc t3798 info impersonate.cpp:69 nsImpersonate Impersonated as user(1, 00000754): rpradeepa
+2025/02/13 12:48:51.834 nsInstallerHelper p2dcc t3798 info proxy.cpp:72 nsUtil Proxy settings: auto detect 1, PAC (null), static (null)
+2025/02/13 12:48:51.834 nsInstallerHelper p2dcc t3798 warn proxy.cpp:155 nsUtil Failed to auto detect proxy or download PAC file, error 12180
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 warn proxy.cpp:155 nsUtil Failed to auto detect proxy or download PAC file, error 12180
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 info impersonate.cpp:80 nsImpersonate Impersonated user(1, 00000754) is reverted.
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 info config.cpp:6287 Config System proxy configuration Detected , System proxy Count 0,Pac Server Host N/A
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 info proxyUtils.cpp:1017 proxyUtils User configured reachable proxy count 0
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 info config.cpp:6359 Config Total active proxy Count 0, Active Proxy List : 
+ Total proxy Count 0, Full Proxy List :
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 info nsDemTaskMgr.cpp:50 DEM init nsDemTaskMgr
+2025/02/13 12:48:53.846 nsInstallerHelper p2dcc t3798 debug CustomAction.cpp:96 nsInstallerHelper updateClientStatusForDem.. 
+2025/02/13 12:48:54.439 nsInstallerHelper p2dcc t3798 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 0
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:330 peer peer cert verify err: 19, errMsg: self signed certificate in certificate chain, depth: 2, subject: /OU=GlobalSign Root CA - R3/O=GlobalSign/CN=GlobalSign
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:89 peer Found trusted CA, infoStatus: 0x100
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:338 peer verifyCertCA returns 1
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:54.442 nsInstallerHelper p2dcc t3798 debug peer.cpp:312 peer VerifyServerCACallback invoked, prverify_ok: 1
+2025/02/13 12:48:55.219 nsInstallerHelper p2dcc t3798 debug nsHTTPClient.cpp:593 downloader 200 OK received
+2025/02/13 12:48:55.219 nsInstallerHelper p2dcc t3798 debug nsHTTPClient.cpp:742 downloader HTTP post returned success
+2025/02/13 12:48:55.219 nsInstallerHelper p2dcc t3798 info config.cpp:7307 Config log msg posted successfully
+2025/02/13 12:48:55.219 nsInstallerHelper p2dcc t3798 debug packageUtils.cpp:578 packageUtils Installation EventDetails: Installed client version 117.1.4.2157
+2025/02/13 12:48:55.219 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/nsuser.conf, err:2
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 debug registry.cpp:379 registry RegGetValue failed to read value: NetCfgInstanceId, flag: 256, err: 2
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 error registry.cpp:943 registry getRegValue failed!
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 debug registry.cpp:379 registry RegGetValue failed to read value: NetCfgInstanceId, flag: 256, err: 2
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 error registry.cpp:943 registry getRegValue failed!
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 debug clientStatusHandler.cpp:300 clientStatusHandler prepared client status message: {
+    "client_status": {
+        "type": "Event",
+        "timestamp": "1739431135",
+        "tenant_id": "",
+        "client_version": "117.1.4.2157",
+        "service_name": "Internet Security",
+        "status": "Disabled",
+        "has_error": "0",
+        "status_v2": "Disabled",
+        "device_classification_status": "unknown",
+        "host_info": {
+            "last_hostinfo_update_timestamp": "1739431123",
+            "hostname": "RPRADEEPA-LP",
+            "os": "Windows",
+            "os_version": "11.0.26100",
+            "device_make": "LENOVO",
+            "device_model": "20X1S10J00",
+            "serialNumber": "PF3M45Z3",
+            "nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61",
+            "managementID": "74142445E682FA40BE8DC81B8643D277",
+            "macAddresses": [
+                "CC:15:31:80:68:12"
+            ]
+        },
+        "event": "Installed",
+        "event_details": "Installed client version 117.1.4.2157",
+        "actor": "System"
+    }
+}
+
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 debug clientStatusHandler.cpp:492 clientStatusHandler [1] try to post client install status
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 info clientStatusHandler.cpp:395 clientStatusHandler client status message: {"client_status": {"type": "Event","timestamp": "1739431135","tenant_id": "","client_version": "117.1.4.2157","service_name": "Internet Security","status": "Disabled","has_error": "0","status_v2": "Disabled","device_classification_status": "unknown","host_info": {"last_hostinfo_update_timestamp": "1739431123","hostname": "RPRADEEPA-LP","os": "Windows","os_version": "11.0.26100","device_make": "LENOVO","device_model": "20X1S10J00","serialNumber": "PF3M45Z3","nsdeviceuid": "FC16909C-5B76-B3D7-F35D-DBF3ED66AB61","managementID": "74142445E682FA40BE8DC81B8643D277","macAddresses": ["CC:15:31:80:68:12"]},"event": "Installed","event_details": "Installed client version 117.1.4.2157","actor": "System"}}
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 error addonmanapi.cpp:685 addonmanapi Post Client Status addon userkey is empty
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 error clientStatusHandler.cpp:401 clientStatusHandler [sessId 0] Failed to post Client status
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 debug eventCache.cpp:35 eventCache EventCache file path C:\ProgramData\netskope\stagent/installereventcache.json
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 info fileUtil.cpp:53 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/installereventcache.json, err:2
+2025/02/13 12:48:55.267 nsInstallerHelper p2dcc t3798 error eventCache.cpp:37 eventCache failed to read file C:\ProgramData\netskope\stagent/installereventcache.json
+2025/02/13 12:48:55.283 nsInstallerHelper p2dcc t3798 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2025/02/13 12:48:55.283 nsInstallerHelper p2dcc t3798 error registry.cpp:569 registry RegDeleteKeyEx failed to delete key: SOFTWARE\\NetskopeProductVersions, err: 2
+2025/02/13 12:48:57.658 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.659 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:57.661 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.661 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:57.663 nsInstallerHelper p2dcc t90fc  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.665 nsInstallerHelper p2dcc t90fc  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:57.668 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:128 nsLogAsync [NPA]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.672 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:130 nsLogAsync [NPA]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:57.672 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:128 nsLogAsync [NS]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.672 nsInstallerHelper p2dcc t90fc info nsLogAsync.cpp:130 nsLogAsync [NS]: <== nsDumpAsync::stopDump, already stopped
+2025/02/13 12:48:57.672 nsInstallerHelper p2dcc t90fc  nsLogAsync.cpp:128 nsLogAsync [LOG]: ==> nsDumpAsync::stopDump
+2025/02/13 12:48:57.676 nsInstallerHelper p2dcc t90fc  nsLogAsync.cpp:130 nsLogAsync [LOG]: <== nsDumpAsync::stopDump, already stopped

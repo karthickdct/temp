@@ -1,0 +1,9 @@
+{
+    "nsUserConfig": {
+        "enablePerUserConfig": "true",
+        "configLocation": "",
+        "token": "HFl5jNQCvQ4Z05w1q9oQ",
+        "host": "addon-concentrix.eu.goskope.com",
+        "autoupdate": "true"
+    }
+}

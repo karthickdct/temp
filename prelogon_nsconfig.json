@@ -1,0 +1,68 @@
+{
+    "clientConfig": {
+        "encryptClientConfig": "false",
+        "dynamicSteering": "false",
+        "nsclient_api_security_no_enc": "false",
+        "secure_config_validation": "false",
+        "secureAccess": "false"
+    },
+    "privateApps": {
+        "reauth_enabled": "false",
+        "reauthentication_on_logon": "false",
+        "prompt_reauthentication_credentials": "false",
+        "device_admin": {
+            "prelogin_username": "",
+            "auto_start_prelogin_tunnel": "true",
+            "enable_aoac_by_prelogon": "false",
+            "cert_ca": ""
+        },
+        "npa_vdi_user": "",
+        "seamless_policy_update": "false",
+        "partner_access": "false",
+        "primary_tenant_name": "",
+        "partner_tenant_info": ""
+    },
+    "npa_client_compose_device_user_id": "false",
+    "npa": {
+        "host": "",
+        "lb_host": "",
+        "port": "443",
+        "keepalive_timeout": "5",
+        "tenant": "",
+        "proxy": "",
+        "domain": "",
+        "cache": {
+            "dns": {
+                "resolvedIP": "",
+                "ttl": "0",
+                "lastResolvedTime": "0",
+                "stats": {
+                    "failureCount": "0",
+                    "successCount": "0",
+                    "lastReportedTime": "0"
+                }
+            }
+        },
+        "port_bypass_enabled": "false",
+        "npa_local_broker_v1": "false",
+        "gslb": {
+            "host": "",
+            "port": "443"
+        }
+    },
+    "npa_client_use_cgnat": "false",
+    "npa_srpv2": "false",
+    "publisher_selection": "false",
+    "npa_gslb_client": "false",
+    "npa_gslb_client_v2": "false",
+    "npa_gslb_client_v3": "false",
+    "npa_gslb_client_pop_count": "10",
+    "npa_gslb_client_no_fallback": "false",
+    "drop_svcb_dns_resolver_query": "false",
+    "npa_handle_dns_https_query": "false",
+    "npa_max_dns_search_domains": "0",
+    "npa_enable_wildcard_app_validation": "false",
+    "npa_enable_tls_cipher_aes128_only": "false",
+    "npa_docker_support": "false",
+    "enable_dem_npa_private_apps": "false"
+}

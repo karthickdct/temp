@@ -1,0 +1,12 @@
+{
+  "version": "25.87.1",
+  "sha256": "91f0c48b43d46fca6e644fb17ba5a4459936ec6bb63d59ba0f592f4560364dad",
+  "buildinfo": [
+    {
+      "nc_algorithms_commit_hash": "8eee8924e3f61dc8cbf42b03411434d0d51bda89",
+      "certpin_decryption_commit_hash": "92e3a2c9834a25f9edd52339566c726914b1a47c",
+      "ci_build_number": "305",
+      "ci_build_timestamp": "2025-07-12 00:39:06"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+    "cache": {
+        "device": {
+            "hostname": "RPRADEEPA-LP",
+            "updateTime": "1768302192",
+            "serial_num": "PF3M45Z3",
+            "os": "Windows",
+            "os_version": "11.0.26100",
+            "model": "20X1S10J00",
+            "make": "LENOVO",
+            "ns_version": "129.0.0.2471"
+        },
+        "device_token": "",
+        "device_token_lastsend": "0",
+        "dns": {
+            "resolvedIP": "",
+            "ttl": "0",
+            "lastResolvedTime": "0",
+            "stats": {
+                "failureCount": "0",
+                "successCount": "0",
+                "lastReportedTime": "0"
+            }
+        },
+        "javaCaRotationStatus": "2"
+    },
+    "clientConfig": {
+        "priority": "-999",
+        "configurationName": "Client Default",
+        "allowClientDisabling": "false",
+        "allowNpaDisabling": "false",
+        "npa_client_allow_disable": "false",
+        "clientAssistedGTM": "false",
+        "steering_config_2": "false",
+        "userNotification": "true",
+        "hideClientIcon": "false",
+        "clientHandleOverlappingDomains": "false",
+        "reportClientStatus": "false",
+        "sendDeviceInfo": "false",
+        "dynamicSteering": "false",
+        "deviceUniqueID": "true",
+        "npa_client_compose_device_user_id": "false",
+        "always_send_nsdeviceuid_new": "false",
+        "dc_custom_label_enabled": "false",
+        "checkCiscoVpn": "false",
+        "clientStatusUpdateIntervalInMin": "5",
+        "configUpdate": {
+            "updateIntervalInMin": "60"
+        },
+        "clientUpdate": {
+            "updateIntervalInMin": "240",
+            "allowAutoUpdate": "true",
+            "showUpdateNotification": "true",
+            "allowAutoGoldenUpdate": "false",
+            "goldenReleaseVersion": "",
+            "goldenDotReleaseUpdate": "false",
+            "useScheduledUpgrade": ""
+        },
+        "clientUninstall": {
+            "allowUninstall": "true",
+            "hash": "",
+            "salt": ""
+        },
+        "clientStatusUpdate": {
+            "heartbeatIntervalInMin": "30"
+        },
+        "protocol": "tls",
+        "clientAllDisable": {
+            "hash": "",
+            "salt": "",
+            "allowDisabled": "false"
+        },
+        "bypassPacDownloadFlow": "false",
+        "localTrafficBypass": "true",
+        "secureAccess": "false",
+        "checkSNI": "false",
+        "enableClientSelfProtection": "false",
+        "enableAOACSupport": "true",
+        "nsclient_api_security_no_enc": "false",
+        "enableUpdatePropertyFrameSupport": "false",
+        "enableTunnelSessionNotFound": "false",
+        "metrics": {
+            "enable": "false",
+            "interval": "360",
+            "backoff_interval": "720",
+            "ping": "3",
+            "traceroute": "1",
+            "dns": "1",
+            "hosts": ""
+        },
+        "externalProxyConfig": "true",
+        "debugSettings": "false",
+        "reconfigureUser": "false",
+        "proxyAuth": "false",
+        "bypassLoopbackDNS": "false",
+        "enhancedCertPinnedApplist": "false",
+        "injectAtTransportLayer": "false",
+        "encryptClientConfig": "false",
+        "bypassPrivateTrafficAtDriver": "false",
+        "ignoreLoopbackProxy": "false",
+        "supportUDPExceptions": "false",
+        "handleExceptionsAtDriver": "false",
+        "blockDnsTCP": "false",
+        "useWebView2": "true",
+        "OverrideAccessMethodDetection": "false",
+        "duplicateRccDataToGEF": "false",
+        "enableDemClientStatus": "false",
+        "demDeviceHealthIntervalInMin": "0",
+        "clientStatusEnableBatching": "0",
+        "demTopConsumptionMetrics": "false",
+        "enableDemHeartbeat": "true",
+        "eventForwarderHost": "",
+        "demconfig_host": "",
+        "pdem_subscription_level": "",
+        "demDpRouteControlCollectInterval": "0",
+        "postureValidation": {
+            "periodic_validation_enabled": "false",
+            "validation": {
+                "interval": "2147483647"
+            }
+        },
+        "overrideUserDisableAfterLogin": "false"
+    },
+    "logLevel": "",
+    "log": {
+        "logLevel": "4",
+        "enablePktDump": "false"
+    },
+    "nsgw": {
+        "host": "",
+        "backupHost": "",
+        "port": ""
+    },
+    "gslb": {
+        "host": "",
+        "port": ""
+    },
+    "sfCheck": {
+        "SFCheckerHost": "",
+        "SFCheckerIP": "",
+        "SFCheckerIP6": ""
+    },
+    "onpremcheck": {
+        "onprem_use_dns": "true",
+        "onprem_host": "",
+        "onprem_ip": "",
+        "onprem_http_host": "",
+        "onprem_additional_ips": "",
+        "onprem_additional_http_hosts": "",
+        "onprem_http_tcp_connection_timeout": "10"
+    },
+    "failClose": {
+        "fail_close": "false",
+        "exclude_npa": "false",
+        "notification": "true",
+        "captive_portal_timeout": "0"
+    },
+    "privateApps": {
+        "reauth_enabled": "false",
+        "reauthentication_on_logon": "false",
+        "device_admin": {
+            "prelogin_username": "",
+            "auto_start_prelogin_tunnel": "true",
+            "enable_aoac_by_prelogon": "true",
+            "cert_ca": ""
+        },
+        "seamless_policy_update": "false"
+    },
+    "npa_client_compose_device_user_id": "false",
+    "npa": {
+        "host": "",
+        "lb_host": "",
+        "port": "443",
+        "keepalive_timeout": "5",
+        "tenant": "",
+        "proxy": "",
+        "domain": "newedge.io",
+        "cache": {
+            "dns": {
+                "resolvedIP": "",
+                "ttl": "0",
+                "lastResolvedTime": "0",
+                "stats": {
+                    "failureCount": "0",
+                    "successCount": "0",
+                    "lastReportedTime": "0"
+                }
+            }
+        },
+        "port_bypass_enabled": "false",
+        "npa_local_broker_v1": "false",
+        "gslb": {
+            "host": "",
+            "port": "443"
+        }
+    },
+    "npa_client_use_cgnat": "false",
+    "npa_srpv2": "false",
+    "publisher_selection": "false",
+    "npa_gslb_client": "false",
+    "npa_gslb_client_v2": "false",
+    "npa_gslb_client_v3": "false",
+    "npa_gslb_client_pop_count": "10",
+    "npa_gslb_client_no_fallback": "false",
+    "drop_svcb_dns_resolver_query": "false",
+    "npa_handle_dns_https_query": "false",
+    "npa_max_dns_search_domains": "0",
+    "npa_enable_wildcard_app_validation": "false",
+    "npa_enable_tls_cipher_aes128_only": "true",
+    "npa_docker_support": "false",
+    "idpconfig": {
+        "allowIdPLogout": "false"
+    },
+    "prc_dp_tenant": "false",
+    "prc_dp_geofence": "false"
+}

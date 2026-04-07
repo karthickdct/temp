@@ -1,0 +1,161 @@
+2026/01/13 16:51:52.341 nsdiag p9f34 t8ff4 info config.cpp:567 Config config init is called for the first time
+2026/01/13 16:51:52.364 nsdiag p9f34 t8ff4 info config.cpp:1222 Config m_enablePerUserConfig: 1
+2026/01/13 16:51:52.367 nsdiag p9f34 t8ff4 info config.cpp:1225 Config m_perUserConfigLocation: 
+2026/01/13 16:51:52.367 nsdiag p9f34 t8ff4 info config.cpp:1228 Config m_eamInstallMode: 0
+2026/01/13 16:51:52.369 nsdiag p9f34 t8ff4 info config.cpp:1231 Config m_idpOnlyFromInstaller: 0
+2026/01/13 16:51:52.369 nsdiag p9f34 t8ff4 info config.cpp:1266 Config m_autoUpdate: 1
+2026/01/13 16:51:52.369 nsdiag p9f34 t8ff4 info config.cpp:1271 Config m_deviceToken: 
+2026/01/13 16:51:52.369 nsdiag p9f34 t8ff4 info FailCloseConfig.cpp:73 FailCloseConfig userconfig failcloseDisable: 0
+2026/01/13 16:51:52.372 nsdiag p9f34 t8ff4 info FailCloseConfig.cpp:80 FailCloseConfig userconfig failcloseDisableForNPA: 0
+2026/01/13 16:51:52.372 nsdiag p9f34 t8ff4 info config.cpp:1018 Config tenant config location: C:\ProgramData\netskope\stagent
+2026/01/13 16:51:52.782 nsdiag p9f34 t8ff4 info deviceInfo.cpp:256 deviceInfo DeviceIdNew, nsDeviceUidNew: [4CC33D7A-1471-676D-0CB4-7B876B3D0B42]
+2026/01/13 16:51:52.783 nsdiag p9f34 t8ff4 info deviceInfo.cpp:89 deviceInfo Device Make: LENOVO
+2026/01/13 16:51:52.783 nsdiag p9f34 t8ff4 info deviceInfo.cpp:142 deviceInfo Device Model: 20X1S10J00
+2026/01/13 16:51:52.783 nsdiag p9f34 t8ff4 info deviceInfo.cpp:265 deviceInfo DeviceId, nsDeviceUid: [FC16909C-5B76-B3D7-F35D-DBF3ED66AB61]
+2026/01/13 16:51:52.785 nsdiag p9f34 t8ff4 info deviceInfo.cpp:269 deviceInfo DeviceId, managementID: [74142445E682FA40BE8DC81B8643D277]
+2026/01/13 16:51:52.785 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/devconfig.json, err:2
+2026/01/13 16:51:52.787 nsdiag p9f34 t8ff4 info config.cpp:13259 Config failed to read file C:\ProgramData\netskope\stagent/devconfig.json
+2026/01/13 16:51:52.787 nsdiag p9f34 t8ff4 info config.cpp:14257 Config ==> CConfig::readDebugModeFile
+2026/01/13 16:51:52.789 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/nsdebugmode.json, err:2
+2026/01/13 16:51:52.789 nsdiag p9f34 t8ff4 info config.cpp:14264 Config failed to read file C:\ProgramData\netskope\stagent/nsdebugmode.json
+2026/01/13 16:51:52.796 nsdiag p9f34 t8ff4 info config.cpp:1521 Config Client config is validated, len 3009
+2026/01/13 16:51:52.796 nsdiag p9f34 t8ff4 info config.cpp:1641 Config device subjson present in config file
+2026/01/13 16:51:52.798 nsdiag p9f34 t8ff4 info config.cpp:1749 Config [SE]: read from client config: m_validateConfig = 0
+2026/01/13 16:51:52.798 nsdiag p9f34 t8ff4 info config.cpp:1767 Config [SE]: read from client config: m_enableSecureEnrollment = 0
+2026/01/13 16:51:52.798 nsdiag p9f34 t8ff4 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2026/01/13 16:51:52.800 nsdiag p9f34 t8ff4 info config.cpp:1841 Config DEM client status data report enabled=0, heartbeat enabled=1, event forwarder=
+2026/01/13 16:51:52.802 nsdiag p9f34 t8ff4 info config.cpp:1882 Config failed to read external proxy configuration: No such node (clientConfig.externalProxy)
+2026/01/13 16:51:52.803 nsdiag p9f34 t8ff4 info fileUtil.cpp:91 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nssteering.json, err: 2
+2026/01/13 16:51:52.803 nsdiag p9f34 t8ff4 error SteeringConfig.cpp:231 SteeringConfig Failed to read steering config file.
+2026/01/13 16:51:52.805 nsdiag p9f34 t8ff4 error config.cpp:5550 Config failed to read steering config file
+2026/01/13 16:51:52.806 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nscacert.pem, err:2
+2026/01/13 16:51:52.807 nsdiag p9f34 t8ff4 error config.cpp:5557 Config failed to read ca cert file
+2026/01/13 16:51:52.807 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nstenantcert.pem, err:2
+2026/01/13 16:51:52.810 nsdiag p9f34 t8ff4 error config.cpp:5563 Config failed to read tenant cert file
+2026/01/13 16:51:52.810 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsexception.json, err:2
+2026/01/13 16:51:52.812 nsdiag p9f34 t8ff4 error config.cpp:5452 Config Failed to read exception list file.
+2026/01/13 16:51:52.812 nsdiag p9f34 t8ff4 error config.cpp:5568 Config failed to read exception list file
+2026/01/13 16:51:52.812 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsbypass.json, err:2
+2026/01/13 16:51:52.812 nsdiag p9f34 t8ff4 error config.cpp:5373 Config Failed to read bypass list file.
+2026/01/13 16:51:52.814 nsdiag p9f34 t8ff4 error config.cpp:5584 Config failed to read bypass list file
+2026/01/13 16:51:52.814 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsdeviceid.json, err:2
+2026/01/13 16:51:52.814 nsdiag p9f34 t8ff4 error config.cpp:5589 Config Failed to read deviceId rules file
+2026/01/13 16:51:52.814 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsbypasscat.json, err:2
+2026/01/13 16:51:52.816 nsdiag p9f34 t8ff4 error config.cpp:5413 Config Failed to read  byapass category list file.
+2026/01/13 16:51:52.816 nsdiag p9f34 t8ff4 error config.cpp:5598 Config failed to read category list file
+2026/01/13 16:51:52.816 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nsoverlap.json, err:2
+2026/01/13 16:51:52.816 nsdiag p9f34 t8ff4 error config.cpp:5603 Config Failed to read overlapping domains file
+2026/01/13 16:51:52.818 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nstunnelpolicy.json, err:2
+2026/01/13 16:51:52.819 nsdiag p9f34 t8ff4 error config.cpp:5608 Config Failed to read nstunnelPolicy.json file
+2026/01/13 16:51:52.819 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/data/nssteering.json, err:2
+2026/01/13 16:51:52.820 nsdiag p9f34 t8ff4 error config.cpp:5334 Config Failed to read steering list file.
+2026/01/13 16:51:52.820 nsdiag p9f34 t8ff4 error config.cpp:5613 Config Failed to read nsSteering.json file
+2026/01/13 16:51:52.820 nsdiag p9f34 t8ff4 error config.cpp:5619 Config nsgw info not available
+2026/01/13 16:51:52.820 nsdiag p9f34 t8ff4 info config.cpp:1067 Config setting STA user agent: hostname: RPRADEEPA-LP
+2026/01/13 16:51:52.825 nsdiag p9f34 t8ff4 info config.cpp:1073 Config setting STA user agent: OS version: 11.0
+2026/01/13 16:51:52.825 nsdiag p9f34 t8ff4 info version.cpp:457 nsUtils Processor architecture is x64
+2026/01/13 16:51:52.827 nsdiag p9f34 t8ff4 info config.cpp:1101 Config setting STA user agent: Windows NT 11.0 x64;Netskope ST Agent 129.0.0.2471;RPRADEEPA-LP
+2026/01/13 16:51:52.827 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/nsidpconfig.json, err:2
+2026/01/13 16:51:52.829 nsdiag p9f34 t8ff4 info idpConfig.cpp:73 idpConfig failed to read nsidpconfig.json file, C:\ProgramData\netskope\stagent/nsidpconfig.json
+2026/01/13 16:51:52.829 nsdiag p9f34 t8ff4 info osUtils.cpp:176 nsUtil Current session id  1
+2026/01/13 16:51:52.829 nsdiag p9f34 t8ff4 info config.cpp:12992 Config createUserConfig: using default m_perUserConfigLocation: %APPDATA%\Netskope\STAgent
+2026/01/13 16:51:52.841 nsdiag p9f34 t8ff4 info config.cpp:13027 Config createUserConfig: SessionId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2026/01/13 16:51:52.841 nsdiag p9f34 t8ff4 info impersonate.cpp:43 nsImpersonate Current user: rpradeepa
+2026/01/13 16:51:52.841 nsdiag p9f34 t8ff4 info config.cpp:10972 Config sessId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2026/01/13 16:51:52.841 nsdiag p9f34 t8ff4 info impersonate.cpp:43 nsImpersonate Current user: rpradeepa
+2026/01/13 16:51:52.856 nsdiag p9f34 t8ff4 info config.cpp:11146 Config [sessId 1] userStatus: 1
+2026/01/13 16:51:52.858 nsdiag p9f34 t8ff4 info config.cpp:11149 Config [sessId 1] npaUserStatus: 1
+2026/01/13 16:51:52.860 nsdiag p9f34 t8ff4 info config.cpp:11152 Config [sessId 1] TunnelID: 
+2026/01/13 16:51:52.860 nsdiag p9f34 t8ff4 info config.cpp:11155 Config [sessId 1] clientStatus: 1
+2026/01/13 16:51:52.860 nsdiag p9f34 t8ff4 info config.cpp:11158 Config [sessId 1] npaClientStatus: 1
+2026/01/13 16:51:52.860 nsdiag p9f34 t8ff4 info config.cpp:11161 Config [sessId 1]  Last tunnelStatus: 0
+2026/01/13 16:51:52.866 nsdiag p9f34 t8ff4 info config.cpp:11164 Config [sessId 1]  Last npaStatus: 6
+2026/01/13 16:51:52.866 nsdiag p9f34 t8ff4 info config.cpp:11168 Config [sessId 1] Last dcStatus: unknown
+2026/01/13 16:51:52.868 nsdiag p9f34 t8ff4 info config.cpp:11172 Config [sessId 1] Last custom dcStatus: unknown
+2026/01/13 16:51:52.870 nsdiag p9f34 t8ff4 info config.cpp:11176 Config [sessId 1] Last custom dcStatusId: -1
+2026/01/13 16:51:52.871 nsdiag p9f34 t8ff4 info config.cpp:11180 Config [sessId 1, userEmail=]  failCloseStatus: 1
+2026/01/13 16:51:52.874 nsdiag p9f34 t8ff4 info eventCache.cpp:72 eventCache Error reading eventscache.json: No such node (12)
+2026/01/13 16:51:52.874 nsdiag p9f34 t8ff4 info userConfig.h:363 UserConfig [sessId 1] fail close reset
+2026/01/13 16:51:52.877 nsdiag p9f34 t8ff4 info impersonate.cpp:43 nsImpersonate Current user: rpradeepa
+2026/01/13 16:51:52.877 nsdiag p9f34 t8ff4 info fileUtil.cpp:282 nsUtils filesystem::exists failed, error 2, file C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json.enc
+2026/01/13 16:51:52.877 nsdiag p9f34 t8ff4 info branding.cpp:52 branding Encryption config 0 -- -1
+2026/01/13 16:51:52.877 nsdiag p9f34 t8ff4 info branding.cpp:64 branding Encryption configuration is disabled by default
+2026/01/13 16:51:52.883 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json, err:2
+2026/01/13 16:51:52.883 nsdiag p9f34 t8ff4 error config.cpp:1294 Config Failed to read branding file C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent/nsbranding.json
+2026/01/13 16:51:52.885 nsdiag p9f34 t8ff4 error config.cpp:675 Config valid branding file not found
+2026/01/13 16:51:52.885 nsdiag p9f34 t8ff4 info config.cpp:679 Config Trying to read branding path from dps.json..
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 info config.cpp:739 Config Parent of Appdata folder :rpradeepa
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 info fileUtil.cpp:54 nsUtils failed to open file for reading: C:\ProgramData\netskope\stagent/dps.json, err:2
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 error config.cpp:753 Config Failed to read dps.json file.
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 error config.cpp:682 Config valid config path not found in dps.json
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 info PostureCheck.cpp:56 PostureCheck SetEnabled:  false
+2026/01/13 16:51:52.887 nsdiag p9f34 t8ff4 info main.cpp:572 CNSDiag Output zip file to C:\Users\rpradeepa\Desktop\NetskopeLogs.zip, 0, 0, 0, 0
+2026/01/13 16:51:52.902 nsdiag p9f34 t8ff4 info NSCom2.cpp:1673 NSCOM2 nscom2 client started - nsDiag_s1
+2026/01/13 16:51:52.908 nsdiag p9f34 t86ac info NSCom2.cpp:327 NSCOM2 socket pair address 127.0.0.1:7995
+2026/01/13 16:51:52.910 nsdiag p9f34 t86ac info NSCom2.cpp:1301 NSCOM2 recvHandshakeAckfromServer: select 1 ret: 1
+2026/01/13 16:51:52.911 nsdiag p9f34 t86ac info NSCom2.cpp:1338 NSCOM2 recvHandshakeAckfromServer: select 2 ret: 1
+2026/01/13 16:51:52.913 nsdiag p9f34 t8ff4 info nsdiag.cpp:1327 CNSDiag NSDIAG connected to the service
+2026/01/13 16:51:52.915 nsdiag p9f34 t8ff4 info config.cpp:1222 Config m_enablePerUserConfig: 1
+2026/01/13 16:51:52.917 nsdiag p9f34 t8ff4 info config.cpp:1225 Config m_perUserConfigLocation: 
+2026/01/13 16:51:52.917 nsdiag p9f34 t8ff4 info config.cpp:1228 Config m_eamInstallMode: 0
+2026/01/13 16:51:52.919 nsdiag p9f34 t8ff4 info config.cpp:1231 Config m_idpOnlyFromInstaller: 0
+2026/01/13 16:51:52.919 nsdiag p9f34 t8ff4 info config.cpp:1266 Config m_autoUpdate: 1
+2026/01/13 16:51:52.921 nsdiag p9f34 t8ff4 info config.cpp:1271 Config m_deviceToken: 
+2026/01/13 16:51:52.921 nsdiag p9f34 t8ff4 info FailCloseConfig.cpp:73 FailCloseConfig userconfig failcloseDisable: 0
+2026/01/13 16:51:52.921 nsdiag p9f34 t8ff4 info FailCloseConfig.cpp:80 FailCloseConfig userconfig failcloseDisableForNPA: 0
+2026/01/13 16:51:52.921 nsdiag p9f34 t8ff4 info config.cpp:1018 Config tenant config location: C:\ProgramData\netskope\stagent
+2026/01/13 16:51:52.923 nsdiag p9f34 t8ff4 info nsdiag.cpp:1346 CNSDiag NSDIAG connected to the service
+2026/01/13 16:51:52.925 nsdiag p9f34 t8ff4 info nsdiag.cpp:399 CNSDiag ======= Following log lines are collected during log collection and are for debugging purposes only =======
+2026/01/13 16:51:52.927 nsdiag p9f34 t8ff4 info nsdiag.cpp:406 CNSDiag Product version: 129.0.0.2471, Timezone: +0530 Operating System: Windows NT 11.0, sessID 0
+2026/01/13 16:51:52.927 nsdiag p9f34 t8ff4 info nsdiag.cpp:418 CNSDiag Windows 10 release ID or build number: .26100
+2026/01/13 16:51:52.934 nsdiag p9f34 t8ff4 error nsdiag.cpp:322 CNSDiag Failed to get bwan working directory from registry, error 2
+2026/01/13 16:51:52.934 nsdiag p9f34 t8ff4 info config.cpp:11051 Config Adding user config for sessId 1
+2026/01/13 16:51:52.936 nsdiag p9f34 t8ff4 info config.cpp:12992 Config createUserConfig: using default m_perUserConfigLocation: %APPDATA%\Netskope\STAgent
+2026/01/13 16:51:52.948 nsdiag p9f34 t8ff4 info config.cpp:13027 Config createUserConfig: SessionId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2026/01/13 16:51:52.952 nsdiag p9f34 t8ff4 info impersonate.cpp:43 nsImpersonate Current user: rpradeepa
+2026/01/13 16:51:52.952 nsdiag p9f34 t8ff4 info config.cpp:10972 Config sessId [1] user config location: C:\Users\rpradeepa\AppData\Roaming\Netskope\STAgent
+2026/01/13 16:51:52.952 nsdiag p9f34 t8ff4 info impersonate.cpp:43 nsImpersonate Current user: rpradeepa
+2026/01/13 16:51:52.958 nsdiag p9f34 t8ff4 info config.cpp:11146 Config [sessId 1] userStatus: 1
+2026/01/13 16:51:52.958 nsdiag p9f34 t8ff4 info config.cpp:11149 Config [sessId 1] npaUserStatus: 1
+2026/01/13 16:51:52.958 nsdiag p9f34 t8ff4 info config.cpp:11152 Config [sessId 1] TunnelID: 
+2026/01/13 16:51:52.964 nsdiag p9f34 t8ff4 info config.cpp:11155 Config [sessId 1] clientStatus: 1
+2026/01/13 16:51:52.964 nsdiag p9f34 t8ff4 info config.cpp:11158 Config [sessId 1] npaClientStatus: 1
+2026/01/13 16:51:52.966 nsdiag p9f34 t8ff4 info config.cpp:11161 Config [sessId 1]  Last tunnelStatus: 0
+2026/01/13 16:51:52.966 nsdiag p9f34 t8ff4 info config.cpp:11164 Config [sessId 1]  Last npaStatus: 6
+2026/01/13 16:51:52.966 nsdiag p9f34 t8ff4 info config.cpp:11168 Config [sessId 1] Last dcStatus: unknown
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info config.cpp:11172 Config [sessId 1] Last custom dcStatus: unknown
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info config.cpp:11176 Config [sessId 1] Last custom dcStatusId: -1
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info config.cpp:11180 Config [sessId 1, userEmail=]  failCloseStatus: 1
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info config.cpp:11203 Config [sessId 1, userEmail=]  privateApps: 0 InternetSecurity:0
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info eventCache.cpp:72 eventCache Error reading eventscache.json: No such node (12)
+2026/01/13 16:51:52.969 nsdiag p9f34 t8ff4 info userConfig.h:363 UserConfig [sessId 1] fail close reset
+2026/01/13 16:51:54.091 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/ipconfig.exe /all
+2026/01/13 16:51:56.205 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/route.exe print
+2026/01/13 16:52:05.521 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/driverquery.exe
+2026/01/13 16:52:07.055 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/netstat.exe -ano
+2026/01/13 16:52:12.041 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/tasklist.exe /svc
+2026/01/13 16:52:13.601 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32/netsh.exe interface ipv4 show subinterface
+2026/01/13 16:52:23.046 nsdiag p9f34 t86ac info osUtils.cpp:562 nsUtil Serial Id obtained [PF3M45Z3]
+2026/01/13 16:52:23.046 nsdiag p9f34 t86ac info osUtils.cpp:565 nsUtil Processor Id obtained [BFEBFBFF000806C1]
+2026/01/13 16:52:23.046 nsdiag p9f34 t86ac info osUtils.cpp:568 nsUtil machine GUID obtained [fd3bc0f2-0f51-4880-8251-45501408c9e2]
+2026/01/13 16:52:30.896 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: "C:\WINDOWS\system32\cmd.exe" /c "chcp 65001 && "C:\WINDOWS\system32\systeminfo.exe""
+2026/01/13 16:52:33.534 nsdiag p9f34 t8ff4 info process.cpp:633 nsUtils Successfully executed command: C:\WINDOWS\system32\wbem\WMIC.exe cpu get * /Format:list
+2026/01/13 16:52:35.953 nsdiag p9f34 t86ac info nsdiag.cpp:1398 CNSDiag Response for GET_DIAG received from server, status: 1
+2026/01/13 16:52:35.961 nsdiag p9f34 t8ff4 info NSCom2.cpp:1702 NSCOM2 1 Bytes sent to wake up select
+2026/01/13 16:52:35.962 nsdiag p9f34 t8ff4 info NSCom2.cpp:1977 NSCOM2 WSA clean up
+2026/01/13 16:52:35.962 nsdiag p9f34 t8ff4 info NSCom2.cpp:1708 NSCOM2 CNSCom2 stopped
+2026/01/13 16:52:35.962 nsdiag p9f34 t8ff4 info nsdiag.cpp:779 CNSDiag start to process files collected by service
+2026/01/13 16:52:35.976 nsdiag p9f34 t8ff4 info fileUtil.cpp:282 nsUtils filesystem::exists failed, error 2, file C:\ProgramData/Netskope/stagent/data/prelogintunnel/nsuser.conf
+2026/01/13 16:52:35.977 nsdiag p9f34 t8ff4 info fileUtil.cpp:282 nsUtils filesystem::exists failed, error 2, file C:\ProgramData/Netskope/stagent/data/prelogintunnel/nsuser.conf.enc
+2026/01/13 16:52:35.977 nsdiag p9f34 t8ff4 info fileUtil.cpp:282 nsUtils filesystem::exists failed, error 2, file C:\ProgramData/Netskope/stagent/data/prelogintunnel/data/nssteering.json
+2026/01/13 16:52:35.977 nsdiag p9f34 t8ff4 info fileUtil.cpp:282 nsUtils filesystem::exists failed, error 2, file C:\ProgramData/Netskope/stagent/data/prelogintunnel/data/nssteering.json.enc
+2026/01/13 16:52:35.977 nsdiag p9f34 t8ff4 info nsdiag.cpp:977 CNSDiag epdlp service is not running
+2026/01/13 16:52:35.981 nsdiag p9f34 t8ff4 info nsdiag.cpp:125 CNSDiag Collecting BWAN log from legacy folder
+2026/01/13 16:52:36.006 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\Logs\logplaceholder for reading, skipping
+2026/01/13 16:52:36.485 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\certutil\certutil.json for reading, skipping
+2026/01/13 16:52:36.520 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\data\dem\dem.json for reading, skipping
+2026/01/13 16:52:36.524 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\dps.json for reading, skipping
+2026/01/13 16:52:36.524 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\eventcache.json for reading, skipping
+2026/01/13 16:52:36.528 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\metrics.json for reading, skipping
+2026/01/13 16:52:36.533 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\ProgramData\Netskope\stagent\nsidpconfig.json for reading, skipping
+2026/01/13 16:52:36.549 nsdiag p9f34 t8ff4 warn nszip.cpp:305 nszip Error opening C:\Users\rpradeepa\AppData\Roaming\Netskope\stagent\Logs\logplaceholder for reading, skipping

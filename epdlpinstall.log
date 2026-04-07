@@ -1,0 +1,751 @@
+(02/13/25-12:48:14)(CA_EPDLPGetParamFromMsi) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:14)(CA_EPDLPGetParamFromMsi) getProperyBufferSizeInCh( FirstInstall ) needs 4 characters
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) property: FirstInstall, value: true
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) getProperyBufferSizeInCh( Upgrading ) needs 0 characters
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) getProperyBufferSizeInCh( Uninstalling ) needs 0 characters
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) getProperyBufferSizeInCh( Maintenance ) needs 0 characters
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) getProperyBufferSizeInCh( RemovingForUpgrade ) needs 0 characters
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) isFirstInstall: 1
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) isUpgrading: 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) isUninstalling: 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) isMaintenance: 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) isRemovingForUpgrade: 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) MsiSetPropertyW(FirstInstall.79F0E80A_92DC_44D1_8D9F_10F967757C2A, 1) returns 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) MsiSetPropertyW(Upgrading.79F0E80A_92DC_44D1_8D9F_10F967757C2A, 0) returns 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) MsiSetPropertyW(Uninstalling.79F0E80A_92DC_44D1_8D9F_10F967757C2A, 0) returns 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) MsiSetPropertyW(Maintenance.79F0E80A_92DC_44D1_8D9F_10F967757C2A, 0) returns 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) MsiSetPropertyW(RemovingForUpgrade.79F0E80A_92DC_44D1_8D9F_10F967757C2A, 0) returns 0
+(02/13/25-12:48:15)(CA_EPDLPGetParamFromMsi) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) getProperyBufferSizeInCh( CustomActionData ) needs 95 characters
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) property: CustomActionData, value: FirstInstall=true;Upgrading=false;Uninstalling=false;Maintenance=false;RemovingForUpgrade=false
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) CustomActionData: FirstInstall=true;Upgrading=false;Uninstalling=false;Maintenance=false;RemovingForUpgrade=false
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall, 1) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading, 0) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling, 0) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance, 0) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade, 0) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) isFirstInstall: 1
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) isUpgrading: 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) isUninstalling: 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) isMaintenance: 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) isRemovingForUpgrade: 0
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) Added value: Upgrade to registry key: Software\NetSkope\EPDLPInstall
+(02/13/25-12:48:26)(CA_EPDLPSetInstallMode) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:26)(CA_EPDLPClearData) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:26)(CA_EPDLPClearData) Cannot delete EPDLP config registry key, err: (2) The system cannot find the file specified.
+(02/13/25-12:48:26)(CA_EPDLPClearData) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) isFirstInstall: 1
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) isUpgrading: 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) isUninstalling: 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) isMaintenance: 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) isRemovingForUpgrade: 0
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) Current installation mode is not uninstalling, do not clear persistent data
+(02/13/25-12:48:27)(CA_EPDLPClearPersistentData) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:32)(CA_EPDLPInstall) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:32)(CA_EPDLPInstall) DeploymentDir (source) is: C:\Program Files (x86)\Netskope\EPDLP Deployment\
+(02/13/25-12:48:32)(CA_EPDLPInstall) $env:ProgramW6432\Netskope\EPDLP (install) is: C:\Program Files\Netskope\EPDLP
+(02/13/25-12:48:32)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\license.rtf' to 'C:\Program Files\Netskope\EPDLP\license.rtf'
+(02/13/25-12:48:32)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp.exe' to 'C:\Program Files\Netskope\EPDLP\epdlp.exe'
+(02/13/25-12:48:32)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\7zip.dll' to 'C:\Program Files\Netskope\EPDLP\7zip.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_man.dll' to 'C:\Program Files\Netskope\EPDLP\epdlp_man.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpdrv.sys' to 'C:\Program Files\Netskope\EPDLP\win\epdlpdrv.sys'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpdrv.inf' to 'C:\Program Files\Netskope\EPDLP\win\epdlpdrv.inf'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_dev_ctrl.sys' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_dev_ctrl.sys'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_dev_ctrl.inf' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_dev_ctrl.inf'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx86.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx86.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx64.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx64.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_hook_hlp.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_hook_hlp.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_document_conversion_man.exe' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_document_conversion_man.exe'
+(02/13/25-12:48:33)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Aspose.Page.dll' to 'C:\Program Files\Netskope\EPDLP\win\Aspose.Page.dll'
+(02/13/25-12:48:33)(CA_EPDLPInstall) epdlp filter not found
+(02/13/25-12:48:33)(CA_EPDLPInstall) Unregister epdlp_dev_ctrl successfully
+(02/13/25-12:48:33)(CA_EPDLPInstall) Added value: JustInstalled to registry key: Software\NetSkope\EPDLP
+(02/13/25-12:48:33)(CA_EPDLPInstall) Added value: ResetDevice to registry key: Software\NetSkope\EPDLP
+(02/13/25-12:48:33)(CA_EPDLPInstall) Added value: CheckDriverVersion to registry key: Software\NetSkope\EPDLP
+(02/13/25-12:48:33)(CA_EPDLPInstall) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:33)(CA_EPDLPFixOld) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:33)(CA_EPDLPFixOld) Could not get deploymentDir. Using default.
+(02/13/25-12:48:35)(CA_EPDLPFixOld) CA_EPDLPFixOld() Successful copy from from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp.exe' to 'C:\Program Files\Netskope\EPDLP\epdlp.exe'
+(02/13/25-12:48:35)(CA_EPDLPFixOld) === Custom action endeded, retval=0 ===
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) isFirstInstall: 1
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) isUpgrading: 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) isUninstalling: 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) isMaintenance: 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) isRemovingForUpgrade: 0
+(02/13/25-12:48:35)(CA_EPDLPUnsetInstallMode) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) getProperyBufferSizeInCh( CustomActionData ) needs 95 characters
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) property: CustomActionData, value: FirstInstall=false;Upgrading=false;Uninstalling=false;Maintenance=false;RemovingForUpgrade=true
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) CustomActionData: FirstInstall=false;Upgrading=false;Uninstalling=false;Maintenance=false;RemovingForUpgrade=true
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall, 0) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading, 0) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling, 0) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance, 0) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade, 1) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) isFirstInstall: 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) isUpgrading: 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) isUninstalling: 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) isMaintenance: 0
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) isRemovingForUpgrade: 1
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) Added value: Upgrade to registry key: Software\NetSkope\EPDLPInstall
+(01/13/26-16:32:02)(CA_EPDLPSetInstallMode) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:02)(CA_EPDLPUninstall) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(01/13/26-16:32:02)(CA_EPDLPUninstall) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) isFirstInstall: 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) isUpgrading: 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) isUninstalling: 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) isMaintenance: 0
+(01/13/26-16:32:02)(CA_EPDLPUninstall) isRemovingForUpgrade: 1
+(01/13/26-16:32:02)(CA_EPDLPUninstall) epdlp filter not found
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Unregister epdlp_dev_ctrl successfully
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Self-protection seems not turned on.
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 1376 winlogon.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 1600 fontdrvhost.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 1608 fontdrvhost.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 1904 dwm.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 3284 igfxCUIServiceN.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 3328 SynTPEnhService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 4212 vpnagent.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5720 WorkspaceONEHubHealthMonitoring.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5892 armsvc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5900 TaskScheduler.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5912 BESClientHelper.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5932 ApsInsSvc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5992 DAX3API.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6024 bf-scanner.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6072 FMService64.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6112 ibmpmsvc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6136 esif_uf.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 3672 Lenovo.Modern.ImController.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5164 IntelAudioService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5168 jhi_service.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5804 LenovoVantageService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 3196 ApsInsMonSvc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 2908 MicrosoftSearchInBing.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5044 LITSSvc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 4028 RtkAudUService64.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6168 SecureConnector.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6184 NVWatchDogService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6252 TbtP2pShortcutService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6316 GoodixSessionService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6376 WMIRegistrationService.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 696 wmiprvse.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 9284 RtkAudUService64.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 9940 NVServicesJ.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 10104 AggregatorHost.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 10404 WLANExt.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 2272 DAX3API.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 2744 sihost.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 5040 SynTPEnh.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 12032 igfxEMN.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 12132 AwWindowsIpc.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 12188 taskhostw.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6388 Explorer.EXE
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 8856 SecureConnector.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 11964 CsSystemTray_7.29.20108.0.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 6088 PowerMgr.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 8344 CrossDeviceResume.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 11308 ctfmon.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 4528 CSFalconContainer.exe
+(01/13/26-16:32:02)(CA_EPDLPUninstall) Process name for pid 12260 RtkAudUService64.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13200 StartMenuExperienceHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13060 Widgets.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 11284 TextInputHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 2768 SecurityHealthSystray.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 4568 WidgetService.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13780 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 5688 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 9132 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 12524 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 5596 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 15412 AWACMClient.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 16036 conhost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13844 cytray.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 16840 AppActions.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 12736 ws1etlm.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 8328 ksmNotifier.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 18008 ws1etlmu.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 16684 conhost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 18464 MoUsoCoreWorker.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 19292 LenovoVantage-(VantageCoreAddin).exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 19028 AdobeCollabSync.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 12144 AdobeCollabSync.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 20372 vpnui.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 18116 xagtnotif.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 18244 jusched.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 23340 jucheck.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 23268 ShellExperienceHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 16064 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 22804 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 23296 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 24716 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 7924 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 10640 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 11936 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 19600 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 30300 unsecapp.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 3152 taskhostw.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 19232 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13764 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 31624 OfficeClickToRun.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 21696 AppVShNotify.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 17412 OUTLOOK.EXE
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 18952 EXCEL.EXE
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 33732 aimgr.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 22448 ai.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 13824 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 26656 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 12796 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 19940 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 15564 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 21864 splwow64.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 22288 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 29144 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 34060 msedgewebview2.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 30712 chrome.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 21020 Microsoft.AAD.BrokerPlugin.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 20860 WindowsPackageManagerServer.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 24060 notepad++.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 32652 LenovoVantage-(GenericMessagingAddin).exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 30868 backgroundTaskHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 14640 PhoneExperienceHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 15132 WINWORD.EXE
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 35788 ai.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 35836 Microsoft.Notes.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 36172 backgroundTaskHost.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 29760 ai.exe
+(01/13/26-16:32:03)(CA_EPDLPUninstall) Process name for pid 36528 LenovoVantage-(LenovoSystemUpdateAddin).exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 32412 powershell.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 24392 conhost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 28172 PresentMonService.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 36116 conhost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 33844 backgroundTaskHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 27004 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 37160 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 14540 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 22320 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 15484 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 8696 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31928 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 25764 ai.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 13224 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 33524 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31388 TPHKLOAD.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31068 TPOSD.EXE
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 35608 SHTCTKY.EXE
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 29676 backgroundTaskHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 4052 ms-teams.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 27820 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 23688 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31976 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 30232 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 36604 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 18380 ms-teams.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 5072 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 5876 UDClientService.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 13148 AppProvisioningPlugin.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 25320 conhost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 7104 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 11652 DllHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31396 backgroundTaskHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 35120 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 26148 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 34176 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 20356 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 15592 OneDrive.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 38136 OneDrive.Sync.Service.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 18184 FileSyncHelper.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 22464 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 1848 ai.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 14048 msoadfsb.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 35336 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 9428 SearchHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 42728 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 40696 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 14608 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 42464 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31532 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 13972 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 31060 SystemSettings.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 38232 backgroundTaskHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 33160 WINWORD.EXE
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 4140 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 18416 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 34344 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 36696 ShellHost.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 5404 BESClient.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 34468 BESClientUI.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 27564 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 14740 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 41348 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 19580 ms-teamsupdate.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 28188 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 19328 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 17720 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 20540 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 21304 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 41872 msedgewebview2.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 4144 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 9996 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 23620 LockApp.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 37136 chrome.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 12456 EXCEL.EXE
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 12780 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 26820 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 16436 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 16772 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 23100 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 42044 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 15836 msedge.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 13656 ZAService.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 21480 agent.exe
+(01/13/26-16:32:04)(CA_EPDLPUninstall) Process name for pid 37636 agent.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 38760 agent_ui.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 32960 SessionAudit.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 24264 conhost.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 37368 ZAFileTransfer.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 5488 ZAFileTransfer.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 5388 cmd.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 11576 conhost.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 24920 OpenConsole.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 41816 WindowsTerminal.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 34000 msiexec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 36652 msiexec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 41928 MsiExec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 7344 MsiExec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 16780 Notepad.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 29232 cmd.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 18768 conhost.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 42512 OpenConsole.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 33992 chrome.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 25240 chrome.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 5772 chrome.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 31200 MsiExec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 10984 MsiExec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 38560 SecureConnector.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Process name for pid 10652 MsiExec.exe
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Found 0 processes
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Win32 1060: Could not open service epdlp for deletion (sometimes not an error).
+(01/13/26-16:32:05)(CA_EPDLPUninstall) Launch INF uninstaller, cmdline=C:\WINDOWS\system32\rundll32.exe setupapi.dll,InstallHinfSection DefaultUninstall 132 C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpdrv.inf
+(01/13/26-16:32:11)(CA_EPDLPUninstall) INF uninstaller returns 0
+(01/13/26-16:32:11)(CA_EPDLPUninstall) File C:\WINDOWS\system32\drivers\epdlpdrv.sys deleted.
+(01/13/26-16:32:22)(CA_EPDLPUninstall) Process exited with status 1
+(01/13/26-16:32:22)(CA_EPDLPUninstall) Launch INF uninstaller, cmdline=C:\WINDOWS\system32\rundll32.exe setupapi.dll,InstallHinfSection DefaultUninstall 132 C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_dev_ctrl.inf
+(01/13/26-16:32:24)(CA_EPDLPUninstall) INF uninstaller returns 0
+(01/13/26-16:32:24)(CA_EPDLPUninstall) File C:\WINDOWS\system32\drivers\epdlp_dev_ctrl.sys deleted.
+(01/13/26-16:32:24)(CA_EPDLPUninstall) Deleting EPDLP install dir 'C:\Program Files\Netskope\EPDLP'...
+(01/13/26-16:32:24)(CA_EPDLPUninstall) Empty Netskope folder 'C:\Program Files\Netskope' deleted.
+(01/13/26-16:32:25)(CA_EPDLPUninstall) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:26)(CA_EPDLPClearData) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(01/13/26-16:32:26)(CA_EPDLPClearData) Deleted EPDLP config registry key.
+(01/13/26-16:32:26)(CA_EPDLPClearData) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) isFirstInstall: 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) isUpgrading: 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) isUninstalling: 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) isMaintenance: 0
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) isRemovingForUpgrade: 1
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) Current installation mode is not uninstalling, do not clear persistent data
+(01/13/26-16:32:26)(CA_EPDLPClearPersistentData) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) === Custom action started, ProductCode={E25AE3B3-B366-4E87-82E0-D52D7F33579C} ===
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) isFirstInstall: 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) isUpgrading: 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) isUninstalling: 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) isMaintenance: 0
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) isRemovingForUpgrade: 1
+(01/13/26-16:32:26)(CA_EPDLPUnsetInstallMode) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) getProperyBufferSizeInCh( CustomActionData ) needs 95 characters
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) property: CustomActionData, value: FirstInstall=false;Upgrading=true;Uninstalling=false;Maintenance=false;RemovingForUpgrade=false
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) CustomActionData: FirstInstall=false;Upgrading=true;Uninstalling=false;Maintenance=false;RemovingForUpgrade=false
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall, 0) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading, 1) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling, 0) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance, 0) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegSetValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade, 0) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) isFirstInstall: 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) isUpgrading: 1
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) isUninstalling: 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) isMaintenance: 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) isRemovingForUpgrade: 0
+(01/13/26-16:32:47)(CA_EPDLPSetInstallMode) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:47)(CA_EPDLPClearData) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:32:47)(CA_EPDLPClearData) Cannot delete EPDLP config registry key, err: (2) The system cannot find the file specified.
+(01/13/26-16:32:47)(CA_EPDLPClearData) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) isFirstInstall: 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) isUpgrading: 1
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) isUninstalling: 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) isMaintenance: 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) isRemovingForUpgrade: 0
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) Current installation mode is not uninstalling, do not clear persistent data
+(01/13/26-16:32:48)(CA_EPDLPClearPersistentData) === Custom action endeded, retval=0 ===
+(01/13/26-16:32:56)(CA_EPDLPInstall) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:32:56)(CA_EPDLPInstall) DeploymentDir (source) is: C:\Program Files (x86)\Netskope\EPDLP Deployment\
+(01/13/26-16:32:56)(CA_EPDLPInstall) $env:ProgramW6432\Netskope\EPDLP (install) is: C:\Program Files\Netskope\EPDLP
+(01/13/26-16:32:56)(CA_EPDLPInstall) Self-protection seems not turned on.
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 1376 winlogon.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 1600 fontdrvhost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 1608 fontdrvhost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 1904 dwm.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 3284 igfxCUIServiceN.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 3328 SynTPEnhService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 4212 vpnagent.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5720 WorkspaceONEHubHealthMonitoring.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5892 armsvc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5900 TaskScheduler.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5912 BESClientHelper.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5932 ApsInsSvc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5992 DAX3API.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6024 bf-scanner.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6072 FMService64.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6112 ibmpmsvc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6136 esif_uf.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 3672 Lenovo.Modern.ImController.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5164 IntelAudioService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5168 jhi_service.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5804 LenovoVantageService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 3196 ApsInsMonSvc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 2908 MicrosoftSearchInBing.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5044 LITSSvc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 4028 RtkAudUService64.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6168 SecureConnector.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6184 NVWatchDogService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6252 TbtP2pShortcutService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6316 GoodixSessionService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6376 WMIRegistrationService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 696 wmiprvse.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 9284 RtkAudUService64.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 9940 NVServicesJ.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 10104 AggregatorHost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 10404 WLANExt.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 2272 DAX3API.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 2744 sihost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 5040 SynTPEnh.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 12032 igfxEMN.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 12132 AwWindowsIpc.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 12188 taskhostw.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6388 Explorer.EXE
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 8856 SecureConnector.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 11964 CsSystemTray_7.29.20108.0.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 6088 PowerMgr.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 8344 CrossDeviceResume.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 11308 ctfmon.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 4528 CSFalconContainer.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 12260 RtkAudUService64.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 13200 StartMenuExperienceHost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 13060 Widgets.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 11284 TextInputHost.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 2768 SecurityHealthSystray.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 4568 WidgetService.exe
+(01/13/26-16:32:56)(CA_EPDLPInstall) Process name for pid 13780 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 5688 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 9132 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 12524 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 5596 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 15412 AWACMClient.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 16036 conhost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 13844 cytray.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 16840 AppActions.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 12736 ws1etlm.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 8328 ksmNotifier.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 18008 ws1etlmu.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 16684 conhost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 18464 MoUsoCoreWorker.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 19292 LenovoVantage-(VantageCoreAddin).exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 19028 AdobeCollabSync.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 12144 AdobeCollabSync.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 20372 vpnui.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 18116 xagtnotif.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 18244 jusched.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 23340 jucheck.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 23268 ShellExperienceHost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 16064 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 22804 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 23296 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 24716 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 7924 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 10640 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 11936 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 19600 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 30300 unsecapp.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 3152 taskhostw.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 19232 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 13764 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 31624 OfficeClickToRun.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 21696 AppVShNotify.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 17412 OUTLOOK.EXE
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 18952 EXCEL.EXE
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 33732 aimgr.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 22448 ai.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 13824 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 26656 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 12796 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 19940 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 15564 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 21864 splwow64.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 22288 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 29144 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 34060 msedgewebview2.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 30712 chrome.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 21020 Microsoft.AAD.BrokerPlugin.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 20860 WindowsPackageManagerServer.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 24060 notepad++.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 32652 LenovoVantage-(GenericMessagingAddin).exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 30868 backgroundTaskHost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 14640 PhoneExperienceHost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 15132 WINWORD.EXE
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 35788 ai.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 35836 Microsoft.Notes.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 36172 backgroundTaskHost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 29760 ai.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 36528 LenovoVantage-(LenovoSystemUpdateAddin).exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 32412 powershell.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 24392 conhost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 28172 PresentMonService.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 36116 conhost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 33844 backgroundTaskHost.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 27004 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 37160 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 14540 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 22320 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 15484 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 8696 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 31928 msedge.exe
+(01/13/26-16:32:57)(CA_EPDLPInstall) Process name for pid 25764 ai.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 13224 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 33524 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31388 TPHKLOAD.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31068 TPOSD.EXE
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 35608 SHTCTKY.EXE
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 29676 backgroundTaskHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 4052 ms-teams.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 27820 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 23688 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31976 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 30232 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 36604 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 18380 ms-teams.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 5072 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 5876 UDClientService.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 13148 AppProvisioningPlugin.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 25320 conhost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 7104 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 11652 DllHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31396 backgroundTaskHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 35120 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 26148 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 34176 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 20356 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 15592 OneDrive.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 38136 OneDrive.Sync.Service.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 18184 FileSyncHelper.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 22464 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 1848 ai.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 14048 msoadfsb.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 35336 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 9428 SearchHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 42728 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 40696 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 14608 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 42464 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31532 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 13972 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 31060 SystemSettings.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 38232 backgroundTaskHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 33160 WINWORD.EXE
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 4140 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 18416 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 34344 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 36696 ShellHost.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 5404 BESClient.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 34468 BESClientUI.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 27564 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 14740 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 41348 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 19580 ms-teamsupdate.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 28188 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 19328 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 17720 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 20540 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 21304 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 41872 msedgewebview2.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 4144 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 9996 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 23620 LockApp.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 37136 chrome.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 12456 EXCEL.EXE
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 12780 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 26820 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 16436 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 16772 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 23100 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 42044 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 15836 msedge.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 13656 ZAService.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 21480 agent.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 37636 agent.exe
+(01/13/26-16:32:58)(CA_EPDLPInstall) Process name for pid 38760 agent_ui.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 32960 SessionAudit.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 24264 conhost.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 37368 ZAFileTransfer.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 5488 ZAFileTransfer.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 5388 cmd.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 11576 conhost.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 24920 OpenConsole.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 41816 WindowsTerminal.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 34000 msiexec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 36652 msiexec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 41928 MsiExec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 7344 MsiExec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 16780 Notepad.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 29232 cmd.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 18768 conhost.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 42512 OpenConsole.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 5772 chrome.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 31200 MsiExec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 10984 MsiExec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Process name for pid 10652 MsiExec.exe
+(01/13/26-16:32:59)(CA_EPDLPInstall) Found 0 processes
+(01/13/26-16:32:59)(CA_EPDLPInstall) Win32 1060: Could not open service epdlpdrv for deletion (sometimes not an error).
+(01/13/26-16:32:59)(CA_EPDLPInstall) Win32 1060: Could not open service epdlp_dev_ctrl for deletion (sometimes not an error).
+(01/13/26-16:32:59)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\license.rtf' to 'C:\Program Files\Netskope\EPDLP\license.rtf'
+(01/13/26-16:32:59)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp.exe' to 'C:\Program Files\Netskope\EPDLP\epdlp.exe'
+(01/13/26-16:32:59)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\7zip.dll' to 'C:\Program Files\Netskope\EPDLP\7zip.dll'
+(01/13/26-16:32:59)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_man.dll' to 'C:\Program Files\Netskope\EPDLP\epdlp_man.dll'
+(01/13/26-16:32:59)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpdrv.sys' to 'C:\Program Files\Netskope\EPDLP\win\epdlpdrv.sys'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpdrv.inf' to 'C:\Program Files\Netskope\EPDLP\win\epdlpdrv.inf'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx86.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx86.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx64.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx64.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_copyhelperx86.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_copyhelperx86.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_copyhelperx64.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_copyhelperx64.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_hook_hlp.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_hook_hlp.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_document_conversion_man.exe' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_document_conversion_man.exe'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp_document_conversion_man.exe.config' to 'C:\Program Files\Netskope\EPDLP\win\epdlp_document_conversion_man.exe.config'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Aspose.Page.dll' to 'C:\Program Files\Netskope\EPDLP\win\Aspose.Page.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Office.Tools.Common.v4.0.Utilities.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Office.Tools.Common.v4.0.Utilities.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeExcel.dll' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeExcel.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeExcel.dll.manifest' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeExcel.dll.manifest'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeExcel.vsto' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeExcel.vsto'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopePowerpoint.dll' to 'C:\Program Files\Netskope\EPDLP\win\NetskopePowerpoint.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopePowerpoint.dll.manifest' to 'C:\Program Files\Netskope\EPDLP\win\NetskopePowerpoint.dll.manifest'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopePowerpoint.vsto' to 'C:\Program Files\Netskope\EPDLP\win\NetskopePowerpoint.vsto'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeWord.dll' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeWord.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeWord.dll.manifest' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeWord.dll.manifest'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeWord.vsto' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeWord.vsto'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeAcrobat.api' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeAcrobat.api'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeAcrobat32.api' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeAcrobat32.api'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeAcrobatBroker.exe' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeAcrobatBroker.exe'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NetskopeAcrobatBroker32.exe' to 'C:\Program Files\Netskope\EPDLP\win\NetskopeAcrobatBroker32.exe'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx32ipc.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx32ipc.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlpx64ipc.dll' to 'C:\Program Files\Netskope\EPDLP\win\epdlpx64ipc.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Bcl.AsyncInterfaces.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Bcl.AsyncInterfaces.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.DependencyInjection.Abstractions.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.DependencyInjection.Abstractions.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.DependencyInjection.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.DependencyInjection.dll'
+(01/13/26-16:33:00)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.Options.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.Options.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.Primitives.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.Primitives.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Win32.Primitives.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Win32.Primitives.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Failed to copy file: C:\Program Files\Netskope\EPDLP\win\Microsoft.Win32.Primitives.dll
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\netstandard.dll' to 'C:\Program Files\Netskope\EPDLP\win\netstandard.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Failed to copy file: C:\Program Files\Netskope\EPDLP\win\netstandard.dll
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.Logging.Abstractions.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.Logging.Abstractions.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Microsoft.Extensions.Logging.dll' to 'C:\Program Files\Netskope\EPDLP\win\Microsoft.Extensions.Logging.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\NTextCat.dll' to 'C:\Program Files\Netskope\EPDLP\win\NTextCat.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Buffers.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Buffers.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Memory.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Memory.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Threading.Tasks.Extensions.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Threading.Tasks.Extensions.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Runtime.CompilerServices.Unsafe.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Runtime.CompilerServices.Unsafe.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.ValueTuple.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.ValueTuple.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Numerics.Vectors.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Numerics.Vectors.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\System.Diagnostics.DiagnosticSource.dll' to 'C:\Program Files\Netskope\EPDLP\win\System.Diagnostics.DiagnosticSource.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\TesseractOCR.dll' to 'C:\Program Files\Netskope\EPDLP\win\TesseractOCR.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\tesseract54.dll' to 'C:\Program Files\Netskope\EPDLP\win\x64\tesseract54.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\leptonica-1.85.0.dll' to 'C:\Program Files\Netskope\EPDLP\win\x64\leptonica-1.85.0.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\Core14.profile.xml' to 'C:\Program Files\Netskope\EPDLP\win\Core14.profile.xml'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.Charting-gdi.resources.dll' to 'C:\Program Files\Netskope\EPDLP\win\de\PdfSharp.Charting-gdi.resources.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp-gdi.resources.dll' to 'C:\Program Files\Netskope\EPDLP\win\de\PdfSharp-gdi.resources.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.DocumentObjectModel.resources.dll' to 'C:\Program Files\Netskope\EPDLP\win\de\MigraDoc.DocumentObjectModel.resources.dll'
+(01/13/26-16:33:01)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.Rendering-gdi.resources.dll' to 'C:\Program Files\Netskope\EPDLP\win\de\MigraDoc.Rendering-gdi.resources.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.RtfRendering-gdi.resources.dll' to 'C:\Program Files\Netskope\EPDLP\win\de\MigraDoc.RtfRendering-gdi.resources.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.DocumentObjectModel.dll' to 'C:\Program Files\Netskope\EPDLP\win\MigraDoc.DocumentObjectModel.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.RtfRendering-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\MigraDoc.RtfRendering-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\MigraDoc.Rendering-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\MigraDoc.Rendering-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.Charting-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp.Charting-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.Quality-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp.Quality-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.System.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp.System.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.WPFonts.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp.WPFonts.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\PdfSharp.Snippets-gdi.dll' to 'C:\Program Files\Netskope\EPDLP\win\PdfSharp.Snippets-gdi.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\chromehelper.exe' to 'C:\Program Files\Netskope\EPDLP\win\chromehelper.exe'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\msvcp140.dll' to 'C:\Program Files\Netskope\EPDLP\win\msvcp140.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\vcruntime140.dll' to 'C:\Program Files\Netskope\EPDLP\win\vcruntime140.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) Copy file from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\vcruntime140_1.dll' to 'C:\Program Files\Netskope\EPDLP\win\vcruntime140_1.dll'
+(01/13/26-16:33:02)(CA_EPDLPInstall) epdlp filter not found
+(01/13/26-16:33:02)(CA_EPDLPInstall) Unregister epdlp_dev_ctrl successfully
+(01/13/26-16:33:02)(CA_EPDLPInstall) Added value: JustInstalled to registry key: Software\NetSkope\EPDLP
+(01/13/26-16:33:02)(CA_EPDLPInstall) Added value: ResetDevice to registry key: Software\NetSkope\EPDLP
+(01/13/26-16:33:02)(CA_EPDLPInstall) Added value: CheckDriverVersion to registry key: Software\NetSkope\EPDLP
+(01/13/26-16:33:02)(CA_EPDLPInstall) === Custom action endeded, retval=0 ===
+(01/13/26-16:33:02)(CA_EPDLPFixOld) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:33:02)(CA_EPDLPFixOld) Could not get deploymentDir. Using default.
+(01/13/26-16:33:03)(CA_EPDLPFixOld) CA_EPDLPFixOld() Successful copy from from 'C:\Program Files (x86)\Netskope\EPDLP Deployment\x64\epdlp.exe' to 'C:\Program Files\Netskope\EPDLP\epdlp.exe'
+(01/13/26-16:33:03)(CA_EPDLPFixOld) === Custom action endeded, retval=0 ===
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) === Custom action started, ProductCode={45CEB59C-F281-4F87-850A-02777DCE30F5} ===
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, FirstInstall) returns 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Upgrading) returns 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Uninstalling) returns 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, Maintenance) returns 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) RegQueryValueExW(Software\NetSkope\EPDLPInstall\Parameters, RemovingForUpgrade) returns 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) isFirstInstall: 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) isUpgrading: 1
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) isUninstalling: 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) isMaintenance: 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) isRemovingForUpgrade: 0
+(01/13/26-16:33:03)(CA_EPDLPUnsetInstallMode) === Custom action endeded, retval=0 ===
